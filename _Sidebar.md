@@ -1,0 +1,1 @@
+![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/MOFFENZEEF_LOGO_youtube.png)
