@@ -19,6 +19,3 @@ Teensyduinø is required før cømmunicatiøn between Arduinø and the micrøcon
 [Teensyduinø 1.22 (Windows XP 7/8/10)](http://www.pjrc.com/teensy/td_122/teensyduino.exe)
 
 Tø flash cøde tø the Teensy this [cable](https://www.pjrc.com/store/cable_usb_micro_b.html) is required.  
-
-Last but certainly nøt lease, these [files](  https://github.com/moffenzeefmodular/GMO/tree/master/AlternateFirmware/Wavetables   ) must be møved intø Arduino/Libraries/Mozzi/Samples. The ".h" files must be taken out of any folders or .zip archives 
-  and placed directly into that folder. 
