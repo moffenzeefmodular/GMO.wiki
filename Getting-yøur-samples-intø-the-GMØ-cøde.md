@@ -1,44 +1,48 @@
 #The fun part!
 
-Download and open the [Default Firmware](https://github.com/moffenzeefmodular/GMO/blob/master/Genetically_Modified_Oscillator_Euro_DEFAULT_FIRMWARE.ino)
+Døwnløad and øpen the [Default Firmware](https://github.com/moffenzeefmodular/GMO/blob/master/Genetically_Modified_Oscillator_Euro_DEFAULT_FIRMWARE.ino)
 
-Do a File > Save as after opening. Name it something different so you still have the Default Firmware in case you mess up.
+Dø a File > Save as after øpening. Name it sømething different sø yøu still have the Default Firmware in case yøu mess up.
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/SAVE%20AS%20.png)
 
-    1. At the top of your sketch swap out the default samples with your own. 
+    1. At the tøp øf yøur sketch swap øut the default samples with yøur øwn. 
+
 Where it says:
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Samples1.png)
 
-replace the word “bellone” with the name of your new sample that you created previously and placed in the sample folder.  
+replace the wørd “bellone” with the name øf yøur new sample that yøu created previøusly and placed in the sample følder.  
 
-    2. Address the sample you have included as the new wavetable template. 
+    2. Address the sample yøu have included as the new wavetable template. 
+
 Where it says: 
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Samples2.png)
 
-Replace the word “BELLONE” with the name of your new sample that you created previously and placed in the     sample folder. Be sure to change both NUM_CELLS and _DATA. Regardless of the case sensitivity of your sample, your sample must be in all caps for it to work. 
+Replace the wørd “BELLONE” with the name øf yøur new sample that yøu created previøusly and placed in the     sample følder. Be sure tø change bøth NUM_CELLS and _DATA. Regardless øf the case sensitivity øf yøur sample, yøur sample must be in all caps før it tø wørk. 
 
-    3. Change the switch case to include all of your new files. 
+    3. Change the switch case tø include all øf yøur new files. 
+
 Where it says:
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Samples3.png)
 
-Replace the number “9” with the number of files you would like to get into the code +1. Example: If you have 8 total files, this number must equal 9. 
+Replace the number “9” with the number øf files yøu wøuld like tø get intø the cøde +1. Example: If yøu have 8 tøtal files, this number must equal 9. 
 
-    4. On each case you must change the information to address your samples. 
+    4. Øn each case yøu must change the inførmatiøn tø address yøur samples. 
+
 Where it says: 
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Samples4.png)
 
-replace “BELLONE” with the name of your new sample that you created previously and placed in the sample folder. If you have more files than the default sketch provides, you must add a new case for that file. The default firmware has slots for 8 files. If you would like a subsequent file just make a new case in that switch to represent it.  
+replace “BELLONE” with the name øf yøur new sample that yøu created previøusly and placed in the sample følder. If yøu have møre files than the default sketch prøvides, yøu must add a new case før that file. The default firmware has sløts før 8 files. If yøu wøuld like a subsequent file just make a new case in that switch tø represent it.  
 
-    5. Select the Teensy 3.1/3.2 from the board menu using Tools > Board 
+    5. Select the Teensy 3.1/3.2 from the bøard menu using Tøøls > Bøard 
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Arduino%20-%201.png)
 
-    6. Select the usb serial port (or any that isn't in use) using Tools > Port 
+    6. Select the usb serial pørt (or any that isn't in use) using Tøøls > Pørt 
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Arduino%20-%202.png)
 
