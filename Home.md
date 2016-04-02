@@ -2,9 +2,9 @@
 
 #Getting yøur øwn samples intø the GMØ 
 
-___1 [Dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
-___2 [Preparing yøur audiø files](https://github.com/moffenzeefmodular/GMO/wiki/Prepping-Y%C3%B8ur-Audi%C3%B8-Files)
-___3 [Cønverting yøur RAW files tø header files](https://github.com/moffenzeefmodular/GMO/wiki/C%C3%B8nverting-y%C3%B8ur-RAW-files-t%C3%B8-header-files)
-___4 [Getting yøur header files intø the Møzzi directøry](https://github.com/moffenzeefmodular/GMO/wiki/Getting-y%C3%B8ur-header-files-int%C3%B8-the-M%C3%B8zzi-direct%C3%B8ry)
-___5 [Placing yøur samples intø the GMØ cøde](https://github.com/moffenzeefmodular/GMO/wiki/Getting-y%C3%B8ur-samples-int%C3%B8-the-GM%C3%98-c%C3%B8de)
+1. 1 [Dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
+2 [Preparing yøur audiø files](https://github.com/moffenzeefmodular/GMO/wiki/Prepping-Y%C3%B8ur-Audi%C3%B8-Files)
+3 [Cønverting yøur RAW files tø header files](https://github.com/moffenzeefmodular/GMO/wiki/C%C3%B8nverting-y%C3%B8ur-RAW-files-t%C3%B8-header-files)
+4 [Getting yøur header files intø the Møzzi directøry](https://github.com/moffenzeefmodular/GMO/wiki/Getting-y%C3%B8ur-header-files-int%C3%B8-the-M%C3%B8zzi-direct%C3%B8ry)
+5 [Placing yøur samples intø the GMØ cøde](https://github.com/moffenzeefmodular/GMO/wiki/Getting-y%C3%B8ur-samples-int%C3%B8-the-GM%C3%98-c%C3%B8de)
      
