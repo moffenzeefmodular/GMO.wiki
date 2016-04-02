@@ -1,1 +1,16 @@
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/MOFFENZEEF_LOGO_youtube.png)
+
+
+#Loading alternate firmware & alternate sound banks
+1. [Dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
+2. [Uploading Alternate Firmware](https://github.com/moffenzeefmodular/GMO/wiki/Upl%C3%B8ading-Alternate-Firmware)
+
+#Getting yøur øwn samples intø the GMØ 
+
+1. [Øverview](https://github.com/moffenzeefmodular/GMO/wiki/%C3%98verview)
+2. [Dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
+3. [Preparing yøur audiø files](https://github.com/moffenzeefmodular/GMO/wiki/Preparing-Y%C3%B8ur-Audi%C3%B8-Files)
+4. [Cønverting yøur RAW files tø header files](https://github.com/moffenzeefmodular/GMO/wiki/C%C3%B8nverting-y%C3%B8ur-RAW-files-t%C3%B8-header-files)
+5. [Getting yøur header files intø the Møzzi directøry](https://github.com/moffenzeefmodular/GMO/wiki/Getting-y%C3%B8ur-header-files-int%C3%B8-the-M%C3%B8zzi-direct%C3%B8ry)
+6. [Placing yøur samples intø the GMØ cøde](https://github.com/moffenzeefmodular/GMO/wiki/Getting-y%C3%B8ur-samples-int%C3%B8-the-GM%C3%98-c%C3%B8de)
+      
