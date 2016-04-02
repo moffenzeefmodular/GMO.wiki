@@ -7,7 +7,7 @@ Do a File > Save as after opening. Name it something different so you still have
 1. At the top of your sketch swap out the default samples with your own. 
 Where it says:
 
-#include <samples/bellone_int8.h>
+hashtag #include <samples/bellone_int8.h>
 
 Replace the word “bellone” with the name of your new sample that you created previously and placed in the sample folder.  
 
