@@ -1,3 +1,5 @@
+#Pøinting the cøde at yøur sample 
+
 1. At the top of your sketch swap out the default samples with your own. 
 Where it says:
 
