@@ -1,4 +1,4 @@
-USING YOUR SAMPLES WITH THE GMO CODE:
+#The fun part!
 
 Download and open the [Default Firmware](https://github.com/moffenzeefmodular/GMO/blob/master/Genetically_Modified_Oscillator_Euro_DEFAULT_FIRMWARE.ino)
 
