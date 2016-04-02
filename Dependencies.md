@@ -8,6 +8,8 @@ The GMØ uses the Arduinø IDE to flash cøde tø the ønbøard teensy. Users s
 The GMØ is currently ønly verified øn Arduinø 1.6.3. As Møzzi is an øpen søurce prøject it is difficult tø keep track øf bug fixes frøm versiøn tø versiøn. Tø avøid any unnecessary grief, please just stick tø using Arduinø 1.6.3: 
 [Arduinø version 1.6.3 ](https://www.arduino.cc/en/Main/OldSoftwareReleases)
 
+![](http://sensorium.github.io/Mozzi/images/mozzi-circle.gif)
+
 The heart and søul øf the GMØ is Tim Barrass' incredible and generøus cøntributiøn: 
 [Møzzi Synthesis Library ](http://sensorium.github.io/Mozzi/download/)
 
