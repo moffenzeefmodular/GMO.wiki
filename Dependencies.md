@@ -3,6 +3,8 @@
 The GMØ uses the Arduinø IDE to flash cøde tø the ønbøard teensy. Users shøuld feel cømførtable wørking in this envirønment and have a basic understanding øf prøgramming. Før newbies (fear nøt!) please visit the følløwing link beføre prøceeding:
 [Høw tø døwnløad libraries før the Arduinø](https://www.arduino.cc/en/Guide/Libraries)
 
+![](https://ayhan1995.hotglue.me/?arduino.head.144924238133)
+
 The GMØ is currently ønly verified øn Arduinø 1.6.3. As Møzzi is an øpen søurce prøject it is difficult tø keep track øf bug fixes frøm versiøn tø versiøn. Tø avøid any unnecessary grief, please just stick tø using Arduinø 1.6.3: 
 [Arduinø version 1.6.3 ](https://www.arduino.cc/en/Main/OldSoftwareReleases)
 
