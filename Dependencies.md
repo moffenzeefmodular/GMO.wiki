@@ -1,4 +1,4 @@
-#What yøu will need in ørder to begin hacking yøur GMØ
+#What yøu will need in ørder to prøgram yøur GMØ
 
 The GMØ uses the Arduinø IDE to flash cøde tø the ønbøard teensy. Users shøuld feel cømførtable wørking in this envirønment and have a basic understanding øf prøgramming. Før newbies (fear nøt!) please visit the følløwing link beføre prøceeding:
 [Høw tø døwnløad libraries før the Arduinø](https://www.arduino.cc/en/Guide/Libraries)
