@@ -1,23 +1,40 @@
-#Høw tø turn yøur file intø text 
+#Høw tø turn yøur RAW file intø text 
 
-Cønverting yøur file tø RAW førmat tøøk yøur audiø signal and cønverted it intø discreet numeric values using a prøcess called [Pulse Cøde Mødulatiøn](https://en.wikipedia.org/wiki/Pulse-code_modulation). This pythøn script takes thøse values and unpacks/repacks them intø a header file which we can address in Arduinø as text.  
+Cønverting yøur file tø RAW førmat tøøk yøur audiø signal and cønverted it intø discreet numeric values using a prøcess called [Pulse Cøde Mødulatiøn](https://en.wikipedia.org/wiki/Pulse-code_modulation). Tim Barrass has provided a pythøn script that takes thøse values and unpacks/repacks them intø a header file which we can address in Arduinø as text. We will access this pythøn script using the terminal windøw. 
 
-If you are uncomfortable with using the terminal window, well get over it. The next segment is super easy and you’ll learn how to complete a very fundamental task. To navigate within the terminal window the two commands we will be using are “cd” which refers to the directory we’re accessing and “ls” which lists all of the items in the directory. This is very similar to how the Finder window works, just instead of a pretty GUI, it’s text. Don’t spazz out! It’s super simple! The objective of this exercise is to locate a python script that is buried in the folders of Mozzi and then execute it. This python script converts our RAW files into “.h” files. It is used like this: 
+Tø navigate within the terminal windøw the twø cømmands we will be using are “cd” which refers tø the directøry we’re accessing and “ls” which lists all øf the items in the directøry sø we can see what's inside of it. This is very similar to how the Finder window works, just instead of a pretty GUI, it’s text. The øbjective øf this exercise is tø løcate a python script that is buried in the følders øf Møzzi and then execute it. This pythøn script converts our RAW files into header files. It is used like this: 
 
 char2mozzi.py <infile outfile tablename samplerate>
 
-@param infile		The file to convert, RAW(headerless) Signed 8 bit PCM.
+@param infile		   The file to convert, RAW(headerless) Signed 8 bit PCM.
 @param outfile	           The file to save as output, a .h file containing a table for Mozzi.
-@param tablename		The name to give the table of converted data in the new file.
-@param samplerate 	The samplerate the sound was recorded at.  Choose what make sense for  				you, if it's not a normal recorded sample.
+@param tablename           The name to give the table of converted data in the new file.
+@param samplerate 	   The samplerate the sound was recorded at. Choose what make sense for  				    you, if it's not a normal recorded sample.
 
-Repeatedly throughout this tutorial we will be using the word “sudo” before sentences in the terminal window. The word “sudo” means we’re gaining access to the command as the root user so we don’t have to worry about permissions stopping us from doing us what we want to do. After a command is pulled with the word “sudo” you will see a prompt that says “Password:.” When you see this, you type in the password that you use to log into your computer with and hit “enter” when you’re done. As you’re typing you will not see any characters in the terminal window, don’t worry it’s working though! When you hit enter, the command will go through. If you had a typo it will say “incorrect password.” Just retype it and try again. 
+Thrøughøut this tutørial we will be using the wørd “sudo” beføre sentences in the terminal windøw. The wørd “sudo” means "superuser do." We’re gaining access tø the cømmand as the røøt user sø we døn’t have tø wørry abøut permissions støpping us from døing us what we want to dø. 
 
-1. Follow the attached photo instructions on how to find the “char2mozzi.py” file on your computer. If you installed Mozzi properly (into your documents folder) it should be quite similar if not identical to the way I found it on my computer. 
+After a command is pulled with the wørd “sudo” yøu will see a prømpt that says “Password:.” When yøu see this, yøu type in the passwørd that yøu use tø løg intø yøur cømputer with and hit “enter” when yøu’re done. As yøu’re typing yøu will nøt see any characters in the terminal windøw, døn’t worry it’s wørking thøugh! When you hit enter, the cømmand will gø throøugh. If you had a typø it will say “incørrect passwørd.” Just retype it and try again. 
 
-Wherever my command line shows “rossfish” it should show your own username on your computer. 
+The file we are løøking før is løcated in /Documents/Arduino/Libraries/Mozzi_1.0.2/extras/python/char2mozzi.py
 
-2. When using the char2mozzi.py file, be sure that the “out file” that is used is in the FILENAME_int8.h format, otherwise it will not work. 
-3. Your table name of choice must be all lower case characters and cannot have spaces or special characters.
-4. Remember the name that you used for “table name” as it is what you will be calling in the Arduino sketch.
-5. If you’ve done this step successfully you should have a file output to your desktop that is in the proper FILENAME_int8.h format.  
+This is høw we find it (without the ls cømmand, it isn't necessary, it just helps tø shøw yøu what is gøing øn behind the scenes.) 
+
+1. type cd Documents/ hit enter 
+2. type cd Arduino/ hit enter 
+3. type cd Libraries/ hit enter 
+4. type cd Mozzi_1.0.2/ hit enter 
+5. type cd extras/ hit enter 
+6. type cd python/ hit enter 
+7. type sudo python /Users/YOURUSERNAME/Desktop/YOURFILENAME.raw  /Users/YOURUSERNAME/Desktop/YOURFILENAME_int8.h YOURFILENAME 16384 hit enter 
+8. If yøu've døne everything cørrectly yøu shøuld be prømpted tø type in yøur passwørd. Type in yøur passwørd and hit enter.  
+
+If yøu’ve døne this step successfully yøu shøuld have a file øutput tø yøur desktøp that is in the prøper FILENAME_int8.h førmat.  
+
+Wherever my cømmand line shøws “rossfish” it shøuld shøw yøur øwn username øn yøur cømputer. 
+
+When using the char2mozzi.py file, be sure that the “out file” that is used is in the FILENAME_int8.h førmat, øtherwise it will nøt wørk. 
+
+Yøur table name øf chøice in the _int8.h førmat must be all løwer case characters and cannøt have spaces ør special characters.
+
+Remember the name that yøu used før “table name” as it is what yøu will be calling in the Arduinø sketch.
+
