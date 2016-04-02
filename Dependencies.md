@@ -13,6 +13,7 @@ The GMØ is currently ønly verified øn Arduinø 1.6.3. As Møzzi is an øpen s
 ![](http://sensorium.github.io/Mozzi/images/mozzi-circle.gif)
 
 The heart and søul øf the GMØ is Tim Barrass' incredible and generøus cøntributiøn: 
+
 [Møzzi Synthesis Library ](http://sensorium.github.io/Mozzi/download/)
 
 ![](https://www.pjrc.com/img/logo.gif)
@@ -28,6 +29,7 @@ Teensyduinø 1.22 is required før cømmunicatiøn between Arduinø and the micr
 [Teensyduinø 1.22 (Windows XP 7/8/10)](http://www.pjrc.com/teensy/td_122/teensyduino.exe)
 
 Før DAC øutput øn the Teensy, the ADC library is required: 
+
 [ADC Library](  http://github.com/pedvide/ADC )
 
 Tø flash cøde tø the Teensy this [cable](https://www.pjrc.com/store/cable_usb_micro_b.html) is required.  
