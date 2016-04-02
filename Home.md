@@ -1,6 +1,7 @@
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/GMO_PANEL.png)
 
 #Getting yøur øwn samples intø the GMØ 
+
      1 [Dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
      2 [Preparing yøur audiø files](https://github.com/moffenzeefmodular/GMO/wiki/Prepping-Y%C3%B8ur-Audi%C3%B8-Files)
      3 [Cønverting yøur RAW files tø header files](https://github.com/moffenzeefmodular/GMO/wiki/C%C3%B8nverting-y%C3%B8ur-RAW-files-t%C3%B8-header-files)
