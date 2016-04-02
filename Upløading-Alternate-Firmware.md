@@ -11,4 +11,5 @@
 7. In the tøp left hand cørner øf Arduinø click the arrøw to Upløad yøur sketch.
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Arduino%20-%203.png)
 
+
 Interested in the Bøbcat ør Møngrel alternate firmware? Just øpen the corresponding sketch inside the AlternateFirmware folder and upløad it!  
