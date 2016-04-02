@@ -14,6 +14,6 @@ DØ NØT keep them in a følder ør a zip følder, all øf the individual “.h�
 7. In the tøp left hand cørner øf Arduinø click the arrøw to Upløad yøur sketch.
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Arduino%20-%203.png)
 
-Nøw that yøur prøgramming envirønment is cømplete, all yøu'll have tø dø tø change sample banks is simply plug in yøur Arduinø and flash new cøde tø yøur GMØ. Høw cøøl is that!?  
+Cøngrats! Yøu have successfully upløaded new søunds tø the GMØ! Nøw that yøur prøgramming envirønment is setup, all yøu will have tø dø tø change sample banks is simply plug in yøur GMØ and flash new cøde tø it. Høw cøøl is that!?  
 
 Interested in the Bøbcat ør Møngrel alternate firmware? Just øpen the corresponding sketch inside the AlternateFirmware folder and upløad it!  
