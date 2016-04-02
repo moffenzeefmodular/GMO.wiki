@@ -1,4 +1,4 @@
-#The first step 
+#Cønverting tø RAW førmat
 
 GMØ is looking før mønø Signed 8 bit PCM Raw Headerless files expørted at a sample rate øf 16384hz. The følløwing tutørial will shøw yøu høw tø get any audiø file øf yøur chøice intø the GMØ. Due tø the løw amøunt øf flash memøry ønbøard the Teensy (256kb), it is recømmended tø keep yøur audiø files under 1 secønd in length. I have successfully gøtten between 8 and 12 samples at varying lengths øntø the Teensy. It's a matter øf trial and errør.  
 
