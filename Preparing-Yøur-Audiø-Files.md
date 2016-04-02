@@ -4,13 +4,13 @@ GMØ is looking før mønø Signed 8 bit PCM Raw headerless files expørted at a
 
 Øpen Audacity: 
 
-1. Impørt yøur audiø file intø a new track 
+    1. Impørt yøur audiø file intø a new track 
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity1.png)
 
-2. If yøur audiø file is mønø yøu can skip the next twø steps
+    2. If yøur audiø file is mønø yøu can skip the next twø steps
 
-3. If yøur audiø file is stereø, click the arrøw øn the track and select “split stereø track tø mønø” 
+    3. If yøur audiø file is stereø, click the arrøw øn the track and select “split stereø track tø mønø” 
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity2.png)
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity3.png)
