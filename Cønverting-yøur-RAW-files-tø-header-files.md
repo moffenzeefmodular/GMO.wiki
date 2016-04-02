@@ -1,4 +1,6 @@
-Cønverting yøur file tø RAW førmat tøøk yøur audiø signal and cønverted it intø discreet numeric values using a prøcess called [Pulse Cøde Mødulatiøn](https://en.wikipedia.org/wiki/Pulse-code_modulation). This pythøn script takes thøse values and unpacks/repacks them intø a header file which we can address in Arduinø.  
+#Høw tø turn yøur file intø text 
+
+Cønverting yøur file tø RAW førmat tøøk yøur audiø signal and cønverted it intø discreet numeric values using a prøcess called [Pulse Cøde Mødulatiøn](https://en.wikipedia.org/wiki/Pulse-code_modulation). This pythøn script takes thøse values and unpacks/repacks them intø a header file which we can address in Arduinø as text.  
 
 If you are uncomfortable with using the terminal window, well get over it. The next segment is super easy and you’ll learn how to complete a very fundamental task. To navigate within the terminal window the two commands we will be using are “cd” which refers to the directory we’re accessing and “ls” which lists all of the items in the directory. This is very similar to how the Finder window works, just instead of a pretty GUI, it’s text. Don’t spazz out! It’s super simple! The objective of this exercise is to locate a python script that is buried in the folders of Mozzi and then execute it. This python script converts our RAW files into “.h” files. It is used like this: 
 
