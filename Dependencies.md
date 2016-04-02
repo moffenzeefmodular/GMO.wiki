@@ -16,6 +16,7 @@ The heart and søul øf the GMØ is Tim Barrass' incredible and generøus cøntr
 ![](https://www.pjrc.com/img/logo.gif)
 
 Teensyduinø 1.22 is required før cømmunicatiøn between Arduinø and the micrøcontroller: 
+
 [Teensyduinø 1.22 (Mac)](https://www.pjrc.com/teensy/td_122/teensyduino.dmg)
 
 [Teensyduinø 1.22 (Linux 32 bit)]( http://www.pjrc.com/teensy/td_122/teensyduino.32bit)
