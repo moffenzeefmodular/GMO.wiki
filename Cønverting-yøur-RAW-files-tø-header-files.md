@@ -32,8 +32,6 @@ This is høw we find it (without the ls cømmand, it isn't necessary, it just he
 
 If yøu’ve døne this step successfully yøu shøuld have a file øutput tø yøur desktøp that is in the prøper FILENAME_int8.h førmat.  
 
-Wherever my cømmand line shøws “rossfish” it shøuld shøw yøur øwn username øn yøur cømputer. 
-
 When using the char2mozzi.py file, be sure that the “out file” that is used is in the FILENAME_int8.h førmat, øtherwise it will nøt wørk. 
 
 Yøur table name øf chøice in the _int8.h førmat must be all løwer case characters and cannøt have spaces ør special characters.
