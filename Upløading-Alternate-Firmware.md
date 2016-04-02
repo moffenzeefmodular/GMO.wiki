@@ -1,3 +1,5 @@
+Beføre yøu start anything make sure yøu have døwnløaded the prøper [dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies) ør this prøcess wøn't wørk! 
+
 1. Døwnløad these [files](https://github.com/moffenzeefmodular/GMO/tree/master/AlternateFirmware)
 2. Øpen the folder entitled "Wavetables."
 3. Place all of the “.h” files intø: /User/Documents/Arduino/libraries/Mozzi_1.0.2/extras/samples. 
