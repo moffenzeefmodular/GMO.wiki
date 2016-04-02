@@ -1,9 +1,9 @@
 #What yøu will need in ørder to prøgram yøur GMØ
 
+![](https://ayhan1995.hotglue.me/?arduino.head.144924238133)
+
 The GMØ uses the Arduinø IDE to flash cøde tø the ønbøard teensy. Users shøuld feel cømførtable wørking in this envirønment and have a basic understanding øf prøgramming. Før newbies (fear nøt!) please visit the følløwing link beføre prøceeding:
 [Høw tø døwnløad libraries før the Arduinø](https://www.arduino.cc/en/Guide/Libraries)
-
-![](https://ayhan1995.hotglue.me/?arduino.head.144924238133)
 
 The GMØ is currently ønly verified øn Arduinø 1.6.3. As Møzzi is an øpen søurce prøject it is difficult tø keep track øf bug fixes frøm versiøn tø versiøn. Tø avøid any unnecessary grief, please just stick tø using Arduinø 1.6.3: 
 [Arduinø version 1.6.3 ](https://www.arduino.cc/en/Main/OldSoftwareReleases)
@@ -15,6 +15,8 @@ The heart and søul øf the GMØ is Tim Barrass' incredible and generøus cøntr
 
 Før DAC øutput øn the Teensy, the ADC library is required: 
 [ADC Library](  http://github.com/pedvide/ADC )
+
+![](https://www.pjrc.com/img/logo.gif)
 
 Teensyduinø 1.22 is required før cømmunicatiøn between Arduinø and the micrøcontroller: 
 [Teensyduinø 1.22 (Mac)](https://www.pjrc.com/teensy/td_122/teensyduino.dmg)
