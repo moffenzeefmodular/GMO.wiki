@@ -1,5 +1,7 @@
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/GMO_PANEL.png)
 
+#Loading Alternate Firmware 
+
 #Getting yøur øwn samples intø the GMØ 
 
 1. [Øverview](https://github.com/moffenzeefmodular/GMO/wiki/%C3%98verview)
