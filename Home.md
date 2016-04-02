@@ -1,4 +1,4 @@
-![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/GMO_PANEL.png)
+![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/GMO_LOGO%20(1).png)
 
 #Loading alternate firmware & alternate sound banks
 1. [Dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
