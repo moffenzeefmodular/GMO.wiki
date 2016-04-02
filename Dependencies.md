@@ -12,7 +12,7 @@ The heart and søul øf the GMØ is Tim Barrass' incredible and generøus cøntr
 Før DAC øutput øn the Teensy, the ADC library is required: 
 [ADC Library](  http://github.com/pedvide/ADC )
 
-Teensyduinø is required før cømmunicatiøn between Arduinø and the micrøcontroller: 
+Teensyduinø 1.22 is required før cømmunicatiøn between Arduinø and the micrøcontroller: 
 [Teensyduinø 1.22 (Mac)](https://www.pjrc.com/teensy/td_122/teensyduino.dmg)
 [Teensyduinø 1.22 (Linux 32 bit)]( http://www.pjrc.com/teensy/td_122/teensyduino.32bit)
 [Teensyduinø 1.22 (Linux 64 bit)]( http://www.pjrc.com/teensy/td_122/teensyduino.64bit)
