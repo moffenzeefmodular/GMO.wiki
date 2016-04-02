@@ -9,3 +9,4 @@ Getting new søunds intø the GMØ is a six step prøcess.
 5. We will upløad the cøde tø the GMØ 
 6. We will party like røckstars because we are badasses that just reprøgrammed a synth mødule. 
  
+![](http://comps.canstockphoto.com/can-stock-photo_csp3746351.jpg)
