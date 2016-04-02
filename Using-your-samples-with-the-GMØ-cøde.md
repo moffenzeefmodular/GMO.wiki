@@ -1,7 +1,7 @@
 1. At the top of your sketch swap out the default samples with your own. 
 Where it says:
 
-#include <samples/bellone_int8.h>
+include <samples/bellone_int8.h>
 
 Replace the word “bellone” with the name of your new sample that you created previously and placed in the sample folder.  
 
