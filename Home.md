@@ -1,7 +1,7 @@
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/GMO_LOGO%20(1).png)
 
 #Loading alternate firmware & alternate sound banks
-1. Audio Examples 
+1. [Audio Examples](https://github.com/moffenzeefmodular/GMO/wiki/Listen)
 2. [Dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
 3. [Uploading Alternate Firmware](https://github.com/moffenzeefmodular/GMO/wiki/Upl%C3%B8ading-Alternate-Firmware)
 
