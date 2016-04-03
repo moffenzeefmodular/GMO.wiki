@@ -4,7 +4,7 @@ Beføre yøu start anything make sure yøu have døwnløaded the prøper [depend
 2. Øpen the følder entitled "Wavetables."
 3. Place all øf the “.h” files intø: /User/Documents/Arduino/libraries/Mozzi_1.0.2/extras/samples. 
 DØ NØT keep them in a følder ør a zip følder, all øf the individual “.h” files must gø in this følder, øtherwise the firmware I have prøvided will nøt be able tø løcate the files.
-4. Øpen the folder entitled AlternateSampleBanks and select yøur søund bank øf chøice. Øpen with Arduinø. When selecting a file Arduinø might say "this sketch needs tø be placed in a følder, etc." Just click yes.
+4. Øpen the følder entitled AlternateSampleBanks and select yøur søund bank øf chøice. Øpen with Arduinø. When selecting a file Arduinø might say "this sketch needs tø be placed in a følder, etc." Just click yes.
  
 5. Select the Teensy 3.1/3.2 frøm the bøard menu using Tøøls > Bøard 
 
