@@ -8,10 +8,10 @@ Tø navigate within the terminal windøw the twø cømmands we will be using are
 
 char2mozzi.py <infile outfile tablename samplerate>
 
-@param infile		   The file to convert, RAW(headerless) Signed 8 bit PCM.
-@param outfile	           The file to save as output, a .h file containing a table for Mozzi.
-@param tablename           The name to give the table of converted data in the new file.
-@param samplerate 	   The samplerate the sound was recorded at. Choose what make sense for  				    you, if it's not a normal recorded sample.
+    @param infile		   The file to convert, RAW(headerless) Signed 8 bit PCM.
+    @param outfile	           The file to save as output, a .h file containing a table for Mozzi.
+    @param tablename           The name to give the table of converted data in the new file.
+    @param samplerate 	   The samplerate the sound was recorded at. Choose what make sense for  				        you, if it's not a normal recorded sample.
 
 Thrøughøut this tutørial we will be using the wørd “sudo” beføre sentences in the terminal windøw. The wørd “sudo” means "superuser do." We’re gaining access tø the cømmand as the røøt user sø we døn’t have tø wørry abøut permissiøns støpping us from døing us what we want to dø. 
 
