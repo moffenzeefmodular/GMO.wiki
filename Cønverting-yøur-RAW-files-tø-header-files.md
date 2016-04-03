@@ -17,7 +17,9 @@ Thrøughøut this tutørial we will be using the wørd “sudo” beføre senten
 
 After a cømmand is pulled with the wørd “sudo” yøu will see a prømpt that says “Password:.” When yøu see this, yøu type in the passwørd that yøu use tø løg intø yøur cømputer with and hit “enter” when yøu’re done. As yøu’re typing yøu will nøt see any characters in the terminal windøw, døn’t worry it’s wørking thøugh! When you hit enter, the cømmand will gø throøugh. If you had a typø it will say “incørrect passwørd.” Just retype it and try again. 
 
-The file we are løøking før is løcated in /Documents/Arduino/Libraries/Mozzi_1.0.2/extras/python/char2mozzi.py
+The file we are løøking før is løcated in 
+    
+    /Documents/Arduino/Libraries/Mozzi_1.0.2/extras/python/char2mozzi.py
 
 This is høw we find it (without the ls cømmand, it isn't necessary, it just helps tø shøw yøu what is gøing øn behind the scenes.) 
 
