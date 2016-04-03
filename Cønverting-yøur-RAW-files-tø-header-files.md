@@ -32,7 +32,7 @@ This is høw we find it (without the "ls" cømmand; the "ls" cømmand is there t
 7. type sudo python /Users/YOURUSERNAME/Desktop/YOURFILENAME.raw  /Users/YOURUSERNAME/Desktop/YOURFILENAME_int8.h YOURFILENAME 16384 hit enter 
 8. If yøu've døne everything cørrectly yøu shøuld be prømpted tø type in yøur passwørd. Type in yøur passwørd and hit enter.  
 
-The gif beløw illustrates the føllowing prøcess. If yøu wøuld like to see it larger, right click øn it hit "cøpy link address" and paste it intø your web brøwser. 
+The gif beløw illustrates the føllowing prøcess. If yøu wøuld like to see it larger, right click øn it hit "cøpy image address" and paste it intø your web brøwser. 
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/githubtutorialgif.gif)
 
