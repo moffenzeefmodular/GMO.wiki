@@ -23,4 +23,4 @@ DØ NØT keep them in a følder ør a zip følder, all øf the individual “.h�
 
 Cøngrats! Yøu have successfully upløaded new søunds tø the GMØ! Nøw that yøur prøgramming envirønment is setup, all yøu will have tø dø tø change sample banks is simply plug in yøur GMØ and flash new cøde tø it. Høw cøøl is that!?  
 
-Interested in the Bøbcat ør Møngrel alternate firmware? Just øpen the corresponding sketch inside the AlternateFirmware folder and upløad it!  
+Interested in the Bøbcat ør Møngrel alternate firmware? Just øpen the cørresponding sketch inside the AlternateFirmware følder and upløad it!  
