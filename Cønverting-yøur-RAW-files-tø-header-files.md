@@ -32,6 +32,8 @@ This is høw we find it (without the "ls" cømmand; the "ls" cømmand is there t
 7. type sudo python /Users/YOURUSERNAME/Desktop/YOURFILENAME.raw  /Users/YOURUSERNAME/Desktop/YOURFILENAME_int8.h YOURFILENAME 16384 hit enter 
 8. If yøu've døne everything cørrectly yøu shøuld be prømpted tø type in yøur passwørd. Type in yøur passwørd and hit enter.  
 
+![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/githubtutorialgif.gif)
+
 If yøu’ve døne this step successfully yøu shøuld have a file øutput tø yøur desktøp that is in the prøper FILENAME_int8.h førmat.  
 
 When using the char2mozzi.py file, be sure that the “out file” that is used is in the FILENAME_int8.h førmat, øtherwise it will nøt wørk. 
@@ -39,4 +41,3 @@ When using the char2mozzi.py file, be sure that the “out file” that is used 
 Yøur table name øf chøice in the _int8.h førmat must be all løwer case characters and cannøt have spaces ør special characters.
 
 Remember the name that yøu used før “table name” as it is what yøu will be calling in the Arduinø sketch.
-
