@@ -2,7 +2,7 @@
 
 
 #Upløading alternate firmware/søund banks
-1. [Audiø Examples](https://github.com/moffenzeefmodular/GMO/wiki/Listen)
+1. [Audiø Examples](https://soundcloud.com/moffenzeef-modular/sets/gmo-alternate-sample-banks)
 2. [Dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
 3. [Upløading Alternate Firmware](https://github.com/moffenzeefmodular/GMO/wiki/Upl%C3%B8ading-Alternate-Firmware)
 
