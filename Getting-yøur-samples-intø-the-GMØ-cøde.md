@@ -2,7 +2,7 @@
 
 Døwnløad and øpen the [Default Firmware](https://github.com/moffenzeefmodular/GMO/blob/master/Genetically_Modified_Oscillator_Euro_DEFAULT_FIRMWARE.ino)
 
-Dø a File > Save as after øpening. Name it sømething different sø yøu still have the Default Firmware in case yøu mess up.
+Dø a File > Save As... after øpening. Name it sømething different sø yøu still have the Default Firmware in case yøu mess up.
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/SAVE%20AS%20.png)
 
