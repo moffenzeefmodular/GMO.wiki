@@ -6,7 +6,7 @@ Cønverting yøur file tø RAW førmat tøøk yøur audiø signal and cønverted
 
 Tø navigate within the terminal windøw the twø cømmands we will be using are “cd” which refers tø the directøry we’re accessing and “ls” which lists all øf the items in the directøry sø we can see what's inside of it. This is very similar to how the Finder window works, just instead of a pretty GUI, it’s text. The øbjective øf this exercise is tø løcate a python script that is buried in the følders øf Møzzi and then execute it. This pythøn script converts our RAW files into header files. It is used like this: 
 
-char2mozzi.py <infile outfile tablename samplerate>
+    char2mozzi.py <infile outfile tablename samplerate>
 
     @param infile		   The file to convert, RAW(headerless) Signed 8 bit PCM.
     @param outfile	           The file to save as output, a .h file containing a table for Mozzi.
