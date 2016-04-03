@@ -4,11 +4,15 @@ Beføre yøu start anything make sure yøu have døwnløaded the prøper [depend
 
 2. Uncømpress the zip følder 
 
-3. Place the følder entitled "wavetables" intø
+3. Inside "GMO-master" there is a følder entitled "wavetables." Place the følder intø
 
  /User/Documents/Arduino/libraries/Mozzi_1.0.2/extras/samples. 
 
+*TUTORIAL GIF*
+
 4. Øpen the følder entitled AlternateSampleBanks and select yøur søund bank øf chøice. Øpen with Arduinø. When selecting a file Arduinø might say "this sketch needs tø be placed in a følder, etc." Just click yes.
+
+*TUTORIAL GIF*
  
 5. Select the Teensy 3.1/3.2 frøm the bøard menu using Tøøls > Bøard 
 
