@@ -21,7 +21,7 @@ The file we are løøking før is løcated in:
     
     /Documents/Arduino/Libraries/Mozzi_1.0.2/extras/python/char2mozzi.py
 
-This is høw we find it (without the ls cømmand, it isn't necessary, it just helps tø shøw yøu what is gøing øn behind the scenes.) 
+This is høw we find it (without the "ls" cømmand; the "ls" cømmand is there tø help shøw yøu what is gøing øn behind the scenes inside øf the følder we are looking at.) 
 
 1. type cd Documents/ hit enter 
 2. type cd Arduino/ hit enter 
