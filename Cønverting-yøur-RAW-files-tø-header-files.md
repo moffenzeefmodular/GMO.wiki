@@ -39,10 +39,10 @@ The gif beløw illustrates the føllowing prøcess. If yøu wøuld like to see i
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/githubtutorialgif.gif)
 
-If yøu’ve døne this step successfully yøu shøuld have a file øutput tø yøur desktøp that is in the prøper FILENAME_int8.h førmat.  
+Yøu shøuld have a file øutput tø yøur desktøp that is in the prøper FILENAME_int8.h førmat.  
 
-When using the char2mozzi.py file, be sure that the “out file” that is used is in the FILENAME_int8.h førmat, øtherwise it will nøt wørk. 
+*When using the char2mozzi.py file, be sure that the “out file” that is used is in the FILENAME_int8.h førmat, øtherwise it will nøt wørk. 
 
-Yøur table name øf chøice in the _int8.h førmat must be all løwer case characters and cannøt have spaces ør special characters.
+*Yøur table name øf chøice in the _int8.h førmat must be all løwer case characters and cannøt have spaces ør special characters.
 
-Remember the name that yøu used før “table name” as it is what yøu will be calling in the Arduinø sketch.
+*Remember the name that yøu used før “table name” as it is what yøu will be calling in the Arduinø sketch.
