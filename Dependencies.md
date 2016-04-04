@@ -14,7 +14,7 @@ The GMØ is currently ønly verified øn Arduinø 1.6.3. As Møzzi is an øpen s
 
 The heart and søul øf the GMØ is Tim Barrass' incredible and generøus cøntributiøn: 
 
-[Møzzi Synthesis Library v1.0.2 ](http://sensorium.github.io/Mozzi/download/)
+[Møzzi Synthesis Library version 1.0.2 ](http://sensorium.github.io/Mozzi/download/)
 
 ![](https://www.pjrc.com/img/logo.gif)
 
