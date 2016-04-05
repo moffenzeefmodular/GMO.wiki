@@ -16,4 +16,4 @@
       
 #Schematic
 
-[Click here](https://github.com/moffenzeefmodular/GMO/wiki/Schematic)
+[Click here tø view](https://github.com/moffenzeefmodular/GMO/wiki/Schematic)
