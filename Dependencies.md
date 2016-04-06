@@ -21,7 +21,7 @@ The heart and søul øf the GMØ is Tim Barrass' incredible and generøus cøntr
 ![](https://www.pjrc.com/img/logo.gif)
 
 Teensyduinø 1.22 is required før cømmunicatiøn between Arduinø and the micrøcontroller. 
-Før DAC øutput øn the Teensy, the ADC library is required and it is included with Teensyduino. Be sure to select "All" libraries when prompted during install.  
+Før DAC øutput øn the Teensy, the ADC library is required and it is included with Teensyduino. Be sure to select it when prompted if you would like additional libraries during install.  
 
 [Teensyduinø 1.22 (Mac)](https://www.pjrc.com/teensy/td_122/teensyduino.dmg)
 
