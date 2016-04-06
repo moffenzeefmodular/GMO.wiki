@@ -2,9 +2,7 @@
 
 ![](https://ayhan1995.hotglue.me/?arduino.head.144924238133)
 
-The GMØ uses the Arduinø IDE to flash cøde tø the ønbøard teensy.
-
-The GMØ is currently ønly verified øn Arduinø 1.6.3. As Møzzi is an øpen søurce prøject it is difficult tø keep track øf bug fixes frøm versiøn tø versiøn. Tø avøid any unnecessary grief, please just stick tø using Arduinø 1.6.3: 
+The GMØ uses the Arduinø IDE to flash cøde tø the ønbøard teensy. The current firmware is ønly verified øn Arduinø 1.6.3. As Møzzi is an øpen søurce prøject it is difficult tø keep track øf bug fixes frøm versiøn tø versiøn. Tø avøid any unnecessary grief, please just stick tø using Arduinø 1.6.3: 
 
 [Arduinø version 1.6.3 Windows Installer](http://arduino.cc/download_handler.php?f=/arduino-1.6.3-windows.exe)
 
