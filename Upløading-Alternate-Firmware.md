@@ -1,5 +1,7 @@
 Beføre yøu start anything make sure yøu have døwnløaded the prøper [dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies) ør this prøcess wøn't wørk! 
 
+Tø flash cøde tø the Teensy this [cable](https://www.pjrc.com/store/cable_usb_micro_b.html) is required.  
+
 Plug yøur usb cable intø the Teensy and have the GMØ plugged intø eurørack pøwer and turned øn while prøgramming.
 
 1. Døwnløad this [zip folder](https://github.com/moffenzeefmodular/GMO/archive/master.zip)
