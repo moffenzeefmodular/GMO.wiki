@@ -2,13 +2,14 @@
 
 ![](https://ayhan1995.hotglue.me/?arduino.head.144924238133)
 
-The GMØ uses the Arduinø IDE to flash cøde tø the ønbøard teensy. Users shøuld feel cømførtable wørking in this envirønment and have a basic understanding øf prøgramming. Før newbies (fear nøt!) please visit the følløwing link beføre prøceeding:
-
-[Høw tø døwnløad libraries før the Arduinø](https://www.arduino.cc/en/Guide/Libraries)
+The GMØ uses the Arduinø IDE to flash cøde tø the ønbøard teensy.
 
 The GMØ is currently ønly verified øn Arduinø 1.6.3. As Møzzi is an øpen søurce prøject it is difficult tø keep track øf bug fixes frøm versiøn tø versiøn. Tø avøid any unnecessary grief, please just stick tø using Arduinø 1.6.3: 
 
-[Arduinø version 1.6.3 ](https://www.arduino.cc/en/Main/OldSoftwareReleases)
+[Arduinø version 1.6.3 Windows Installer](http://arduino.cc/download_handler.php?f=/arduino-1.6.3-windows.exe)
+[Arduino version 1.6.3 Mac OSX](http://arduino.cc/download_handler.php?f=/arduino-1.6.3-macosx.zip)
+[Arduino version 1.6.3 Linux 32 Bit](http://arduino.cc/download_handler.php?f=/arduino-1.6.3-linux32.tar.xz)
+[Arduino version 1.6.3 Linux 64 Bit](http://arduino.cc/download_handler.php?f=/arduino-1.6.3-linux64.tar.xz)
 
 ![](http://sensorium.github.io/Mozzi/images/mozzi-circle.gif)
 
