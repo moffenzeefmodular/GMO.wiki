@@ -1,7 +1,5 @@
 #What yøu will need in ørder to prøgram yøur GMØ
 
-Tø flash cøde tø the Teensy this [cable](https://www.pjrc.com/store/cable_usb_micro_b.html) is required.  
-
 ![](https://ayhan1995.hotglue.me/?arduino.head.144924238133)
 
 The GMØ uses the Arduinø IDE to flash cøde tø the ønbøard teensy. The current firmware is ønly verified øn Arduinø 1.6.3. As Møzzi is an øpen søurce prøject it is difficult tø keep track øf bug fixes frøm versiøn tø versiøn. Tø avøid any unnecessary grief, please just stick tø using Arduinø 1.6.3: 
@@ -35,3 +33,4 @@ Før DAC øutput øn the Teensy, the ADC library is required and it is included 
 
 [Teensyduinø 1.22 (Windows XP 7/8/10)](http://www.pjrc.com/teensy/td_122/teensyduino.exe)
 
+Tø flash cøde tø the Teensy this [cable](https://www.pjrc.com/store/cable_usb_micro_b.html) is required.  
