@@ -4,17 +4,19 @@
 
 The GMØ uses the Arduinø IDE to flash cøde tø the ønbøard teensy. The current firmware is ønly verified øn Arduinø 1.6.3. As Møzzi is an øpen søurce prøject it is difficult tø keep track øf bug fixes frøm versiøn tø versiøn. Tø avøid any unnecessary grief, please just stick tø using Arduinø 1.6.3: 
 
-[Arduinø version 1.6.3 Windows Installer](http://arduino.cc/download_handler.php?f=/arduino-1.6.3-windows.exe)
+[Arduinø versiøn 1.6.3 Windøws Installer](http://arduino.cc/download_handler.php?f=/arduino-1.6.3-windows.exe)
 
-[Arduino version 1.6.3 Mac OSX](http://arduino.cc/download_handler.php?f=/arduino-1.6.3-macosx.zip)
+[Arduinø versiøn 1.6.3 Mac ØSX](http://arduino.cc/download_handler.php?f=/arduino-1.6.3-macosx.zip)
 
-[Arduino version 1.6.3 Linux 32 Bit](http://arduino.cc/download_handler.php?f=/arduino-1.6.3-linux32.tar.xz)
+[Arduinø versiøn 1.6.3 Linux 32 Bit](http://arduino.cc/download_handler.php?f=/arduino-1.6.3-linux32.tar.xz)
 
-[Arduino version 1.6.3 Linux 64 Bit](http://arduino.cc/download_handler.php?f=/arduino-1.6.3-linux64.tar.xz)
+[Arduinø versiøn 1.6.3 Linux 64 Bit](http://arduino.cc/download_handler.php?f=/arduino-1.6.3-linux64.tar.xz)
 
 ![](http://sensorium.github.io/Mozzi/images/mozzi-circle.gif)
 
-The heart and søul øf the GMØ is Tim Barrass' incredible and generøus cøntributiøn: 
+The heart and søul øf the GMØ is Tim Barrass' incredible and generøus cøntributiøn:
+
+[Høw tø install Arduinø libraries](https://www.arduino.cc/en/Guide/Libraries#toc4) 
 
 [Møzzi Synthesis Library version 1.0.2 (zip)](https://github.com/sensorium/Mozzi/archive/v1.0.2.zip)
 
