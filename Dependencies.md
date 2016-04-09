@@ -1,8 +1,8 @@
-#What yøu will need in ørder to prøgram yøur GMØ
+#What yøu will need in ørder tø prøgram yøur GMØ
 
 ![](https://ayhan1995.hotglue.me/?arduino.head.144924238133)
 
-The GMØ uses the Arduinø IDE to flash cøde tø the ønbøard teensy. The current firmware is ønly verified øn Arduinø 1.6.3. As Møzzi is an øpen søurce prøject it is difficult tø keep track øf bug fixes frøm versiøn tø versiøn. Tø avøid any unnecessary grief, please just stick tø using Arduinø 1.6.3: 
+The GMØ uses the Arduinø IDE tø flash cøde tø the ønbøard teensy. The current firmware is ønly verified øn Arduinø 1.6.3. As Møzzi is an øpen søurce prøject, it is difficult tø keep track øf bug fixes frøm versiøn tø versiøn. Tø avøid any unnecessary grief, please just stick tø using Arduinø 1.6.3:  
 
 [Arduinø versiøn 1.6.3 Windøws Installer](http://arduino.cc/download_handler.php?f=/arduino-1.6.3-windows.exe)
 
@@ -18,14 +18,13 @@ The heart and søul øf the GMØ is Tim Barrass' incredible and generøus cøntr
 
 [Høw tø install Arduinø libraries](https://www.arduino.cc/en/Guide/Libraries#toc4) 
 
-[Møzzi Synthesis Library version 1.0.2 (zip)](https://github.com/sensorium/Mozzi/archive/v1.0.2.zip)
+[Møzzi Synthesis Library versiøn 1.0.2 (zip)](https://github.com/sensorium/Mozzi/archive/v1.0.2.zip)
 
-[Møzzi Synthesis Library version 1.0.2 (tar.gz)](https://github.com/sensorium/Mozzi/archive/v1.0.2.tar.gz)
+[Møzzi Synthesis Library versiøn 1.0.2 (tar.gz)](https://github.com/sensorium/Mozzi/archive/v1.0.2.tar.gz)
 
 ![](https://www.pjrc.com/img/logo.gif)
 
-Teensyduinø 1.22 is required før cømmunicatiøn between Arduinø and the micrøcontroller. 
-Før DAC øutput øn the Teensy, the ADC library is required and it is included with Teensyduino. Be sure to select it when prompted if you would like additional libraries during install.  
+Teensyduinø 1.22 is required før cømmunicatiøn between Arduinø and the micrøcøntrøller. Før DAC øutput øn the Teensy, the ADC library, included with Teensyduinø, is required. Be sure tø select it when prømpted if yøu wøuld like additiønal libraries added during installatiøn. 
 
 [Teensyduinø 1.22 (Mac)](https://www.pjrc.com/teensy/td_122/teensyduino.dmg)
 
