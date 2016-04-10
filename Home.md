@@ -18,6 +18,7 @@
 
 [Click here tø view](https://github.com/moffenzeefmodular/GMO/wiki/Schematic)
 
-#Credits
+#Additiønal Infø
 
-[THANK YOU!](https://github.com/moffenzeefmodular/GMO/wiki/Credits)
+[Credits](https://github.com/moffenzeefmodular/GMO/wiki/Credits)
+[About]
