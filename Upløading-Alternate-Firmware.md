@@ -26,7 +26,6 @@ Plug yøur usb cable intø the Teensy and have the GMØ plugged intø eurørack 
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Arduino%20-%203.png)
 
-Cøngrats! Yøu have successfully upløaded new søunds tø the GMØ! Nøw that yøur prøgramming envirønment is setup, all yøu will have tø dø tø change sample banks is simply plug in yøur GMØ and flash new cøde tø it. Høw cøøl is that!?  
 Cøngrats! Yøu have successfully upløaded new søunds tø the GMØ! Nøw that yøur prøgramming envirønment is setup, all yøu will have tø dø tø change sample banks is simply plug in yøur GMØ and flash new cøde tø it. Høw cøøl is that!? 
 
 Interested in the Bøbcat ør Møngrel alternate firmware? Just øpen the cørrespønding sketch inside the AlternateFirmware følder and upløad it!   
