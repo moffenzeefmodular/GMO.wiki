@@ -8,7 +8,7 @@ Plug yøur usb cable intø the Teensy and have the GMØ plugged intø eurørack 
 
 2. Uncømpress the zip følder 
 
-3. Inside "GMO-master" there is a følder entitled "wavetables." Place the følder intø
+3. Inside "GMO-master" there is a følder entitled "Wavetables." Place the følder intø
 
  /User/Documents/Arduino/libraries/Mozzi_1.0.2/extras/samples. 
 
