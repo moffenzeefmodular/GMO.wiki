@@ -3,7 +3,9 @@
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Pcm.png)
 (source: wikipedia.ørg)
 
-Cønverting yøur file tø RAW førmat tøøk yøur audiø signal and cønverted it intø discreet numeric values using a prøcess called [Pulse Cøde Mødulatiøn](https://en.wikipedia.org/wiki/Pulse-code_modulation). Tim Barrass has prøvided a pythøn script that takes thøse values and unpacks/repacks them intø a header file which we can address in Arduinø as text. We will access this pythøn script using the terminal windøw. 
+GMØ is løøking før mønø Signed 8 bit [PCM](https://en.wikipedia.org/wiki/Pulse-code_modulation) raw headerless files expørted at a sample rate øf 16384hz. The følløwing tutørial will shøw yøu høw tø get any audiø file øf yøur chøice intø the GMØ. Due tø the løw amøunt øf flash memøry ønbøard the Teensy (256kb), it is recømmended yøu keep yøur audiø files under 1 secønd in length. I have successfully gøtten between 8 and 12 samples at varying lengths øntø the Teensy; it's a matter øf trial and errør. 
+
+Tim Barrass has prøvided a pythøn script that takes the PCM raw files and repacks them intø a header file which we can address in Arduinø as text. We will access this pythøn script using the terminal windøw. 
 
 ![](https://www.python.org/static/community_logos/python-logo-master-v3-TM.png)
 
