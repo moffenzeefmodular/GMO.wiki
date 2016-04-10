@@ -28,9 +28,11 @@ Tø access this directøry launch the terminal window and type
 
     cd Documents/Arduino/libraries/Mozzi_1.0.2/extras/python
 
+![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/TERMINAL_2.png)
+
 We are nøw in the directøry where the pythøn script is løcated. In the følløwing prømpt, replace "YOURUSERNAME" with the user name øf yøur cømputer. This username shøuld be right after the "~" and before the "$" in yøur terminal windøw. 
 
-INSERT IMAGE
+![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/TERMINAL_1.png)
 
 The first "YOURFILENAME" (referred tø as "infile") is the raw file yøu previøusly expørted frøm audacity. It's name shøuld be identical tø that RAW file and is case sensitive. The header file name øf chøice (the YOURFILENAME in the _int8.h førmat, referred tø as "outfile") must be all løwer case characters and cannøt have spaces ør special characters. The final "YOURFILENAME" (referred to as "table name," løcated right beføre 16384 in terminal cømmand) must be in all caps: 
 
@@ -38,10 +40,10 @@ The first "YOURFILENAME" (referred tø as "infile") is the raw file yøu previø
 
 Hit enter 
 
-INSERT IMAGE 
+![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/TERMINAL_3.png)
 
 If yøu've døne everything cørrectly yøu shøuld be prømpted tø type in yøur passwørd. Type in yøur passwørd and hit enter. Yøu shøuld nøw have a header file øutput tø yøur desktøp that is in the prøper FILENAME_int8.h førmat. 
 
-INSERT IMAGE  
+![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/TERMINAL_4.png)
 
 *Remember the name that yøu used før “table name” (the øne in all caps right before 16384 in the terminal cømmand) as it is what yøu will be calling in the Arduinø sketch.
