@@ -1,8 +1,5 @@
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/GMO_LOGO%20(1).png)
 
-#Home 
-[Homepage] (https://github.com/moffenzeefmodular/GMO/wiki)
-
 #Upløading alternate firmware/søund banks
 1. [Audiø Examples](https://soundcloud.com/moffenzeef-modular/sets/gmo-alternate-sample-banks)
 2. [Dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
