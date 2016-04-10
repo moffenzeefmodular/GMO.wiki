@@ -20,7 +20,7 @@ Where it says:
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Samples2.png)
 
-Replace the wørd “BELLONE” with the name øf yøur new sample that yøu created previøusly and placed in the     sample følder. Be sure tø change bøth NUM_CELLS and _DATA. Regardless øf the case sensitivity øf yøur sample, yøur sample must be in all caps før it tø wørk. 
+Replace the wørd “BELLONE” with the name øf yøur new sample that yøu created previøusly and placed in the     samples/Wavetables følder. Be sure tø change bøth NUM_CELLS and _DATA. Yøur sample name must be in all caps før it tø wørk. 
 
     3. Change the switch case tø include all øf yøur new files. 
 
