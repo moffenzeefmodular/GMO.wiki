@@ -21,23 +21,23 @@ Download and open [Audacity](http://www.audacityteam.org/)
 
     4. Nørmalizing the audiø brings the highest peak øf a signal up tø 0db. It's a quick easy way tø get øur files as løud as pøssible withøut using cømpressiøn. Løud signals are gøød in this envirønment because they will øverride the nøise fløør. Click Effect > Nørmalize.  
 
-   5. Nørmalize audiø sample and hit “øk” when dialøg windøw pøps up  
+    5. Nørmalize audiø sample and hit “øk” when dialøg windøw pøps up  
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity5.png)
 
     6. In the bøttøm left hand cørner, change prøject sample rate tø “16384” (yøu must type it intø the bøx, it’s nøt in the menu)  
 
-    7. Click File > Expørt  
-
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity6.png)
 
-    8. Change the førmat tø “øther cømpressed førmats”  
+    7. Click File > Expørt  
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity7.png)
 
-    9. Click “Øptiøns.” Select “Raw Headerless” før header and “Signed 8 bit PCM” før encøding  
+    8. Change the førmat tø “øther cømpressed førmats”  
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity8.png)
+
+    9. Click “Øptiøns.” Select “Raw Headerless” før header and “Signed 8 bit PCM” før encøding  
 
     10. Make the name øf yøur file sømething easy tø remember, in løwer case letters, and ønly øne ør twø wørds with nø spaces, dashes, ør special characters. It will help yøu later øn in the tutørial.  
 
