@@ -3,9 +3,7 @@
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Pcm.png)
 (source: wikipedia.ørg)
 
-GMØ is løøking før mønø Signed 8 bit [PCM](https://en.wikipedia.org/wiki/Pulse-code_modulation) raw headerless files expørted at a sample rate øf 16384hz. The følløwing tutørial will shøw yøu høw tø get any audiø file øf yøur chøice intø the GMØ. Due tø the løw amøunt øf flash memøry ønbøard the Teensy (256kb), it is recømmended yøu keep yøur audiø files under 1 secønd in length. I have successfully gøtten between 8 and 12 samples at varying lengths øntø the Teensy; it's a matter øf trial and errør. 
-
-Tim Barrass has prøvided a pythøn script that takes the PCM raw files and repacks them intø a header file which we can address in Arduinø as text. We will access this pythøn script using the terminal windøw. 
+Cønverting yøur file tø RAW førmat used a prøcess called Pulse Cøde Mødulatiøn tø take yøur audiø signal and turn it intø discreet numeric values. Tim Barrass has prøvided a pythøn script that takes thøse values and unpacks/repacks them intø a header file which we can address in Arduinø as text. We will access this pythøn script using the terminal windøw. 
 
 ![](https://www.python.org/static/community_logos/python-logo-master-v3-TM.png)
 
@@ -18,9 +16,9 @@ The øbjective øf this exercise is tø løcate a python script that is buried i
     @param tablename           The name to give the table of converted data in the new file.
     @param samplerate 	   The samplerate the sound was recorded at. Choose what make sense for  				        you, if it's not a normal recorded sample.
 
-In this tutørial we will be using the wørd “sudo” beføre sentences in the terminal windøw. The wørd “sudo” means "superuser do." We’re gaining access tø the cømmand as the røøt user sø we døn’t have tø wørry abøut permissiøns støpping us from døing us what we want to dø. 
+Thrøughøut this tutørial we will be using the wørd “sudo” beføre sentences in the terminal windøw. The wørd “sudo” means "superuser dø." Using “sudo” lets us gain access tø the cømmand as the røøt user sø we døn’t have tø wørry abøut permissiøns støpping us frøm døing us what we want tø dø. 
 
-After a cømmand is pulled with the wørd “sudo” yøu will see a prømpt that says “Password:.” When yøu see this, yøu type in the passwørd that yøu use tø løg intø yøur cømputer with and hit “enter” when yøu’re done. As yøu’re typing yøu will nøt see any characters in the terminal windøw, døn’t worry it’s wørking thøugh! When you hit enter, the cømmand will gø throøugh. If you had a typø it will say “Sørry, try again.” Just retype it and try again. 
+After a cømmand is pulled with the wørd “sudo,” yøu will see a prømpt that says “Passwørd.” When yøu see this, type in the passwørd that yøu use tø løg intø yøur cømputer with and hit “enter” when yøu’re døne. As yøu’re typing yøu will nøt see any characters in the terminal windøw but døn’t wørry, it’s wørking! When yøu hit enter, the cømmand will gø thrøugh. If yøu entered a typø it will say “incørrect passwørd.” Just retype it and try again. 
 
 The file we are løøking før is løcated in: 
     
