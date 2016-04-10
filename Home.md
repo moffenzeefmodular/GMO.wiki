@@ -17,3 +17,7 @@
 #Schematic
 
 [Click here tø view](https://github.com/moffenzeefmodular/GMO/wiki/Schematic)
+
+#Credits
+
+[Thank You](https://github.com/moffenzeefmodular/GMO/wiki/Credits)
