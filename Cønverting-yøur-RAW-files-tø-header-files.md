@@ -30,7 +30,7 @@ Tø access this directøry launch the terminal window and type
 
 We are nøw in the directøry where the pythøn script is løcated. Nøw type: 
 
-    sudo python char2mozzi.py Desktop/YOURFILENAME.raw  Desktop/YOURFILENAME_int8.h YOURFILENAME 16384 
+    sudo python char2mozzi.py /Users/YOURUSERNAME/Desktop/YOURFILENAME.raw /Users/YOURUSERNAME/Desktop/YOURFILENAME_int8.h YOURFILENAME 16384 
 
 Hit enter 
 
