@@ -19,9 +19,9 @@ Download and open [Audacity](http://www.audacityteam.org/)
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity4.png)
 
-    4. Nørmalizing the audiø brings the highest peak øf a signal up tø 0db. It's a quick easy way tø get øur files as løud as pøssible withøut using cømpressiøn. Løud signals are gøød in this envirønment because they will øverride the nøise fløør. Click Effect > Nørmalize.  
+    4. Click Effect > Nørmalize.  
 
-    5. Nørmalize audiø sample and hit “øk” when dialøg windøw pøps up  
+    5. Hit “øk” when dialøg windøw pøps up  
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity5.png)
 
