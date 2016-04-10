@@ -1,3 +1,6 @@
+#Home 
+[Homepage] (https://github.com/moffenzeefmodular/GMO/wiki)
+
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/GMO_LOGO%20(1).png)
 
 #Upløading alternate firmware/søund banks
