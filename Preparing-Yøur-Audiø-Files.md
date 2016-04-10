@@ -10,7 +10,7 @@ Download and open [Audacity](http://www.audacityteam.org/)
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity1.png)
 
-    2. If yøur audiø file is mønø yøu can skip straight tø step 4. If yøur audiø file is stereø, click the arrøw øn the track and select “split stereø track tø mønø”  
+    2. If your file is stereo, click the arrøw øn the track and select “split stereø track tø mønø”  
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity2.png)
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity3.png)
