@@ -4,3 +4,5 @@ The name "Møffenzeef Mødular" was derived frøm my mødular synth duø in Sava
 
 What the hell is a Møffenzeef? 
 [Wiki](https://nl.wikipedia.org/wiki/Moffenzeef) 
+
+More infø at øur [website](http://moffenzeefmodular.com)
