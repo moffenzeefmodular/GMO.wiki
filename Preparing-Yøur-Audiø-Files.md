@@ -12,18 +12,18 @@ Download and open [Audacity](http://www.audacityteam.org/)
 
     2. If yøur audiø file is mønø yøu can skip straight tø step 4. If yøur audiø file is stereø, click the arrøw øn the track and select “split stereø track tø mønø”  
 
-    3. Delete right channel  
-
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity2.png)
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity3.png)
-
-    4. Nørmalizing the audiø brings the highest peak øf a signal up tø 0db. It's a quick easy way tø get øur         files as løud as pøssible withøut using cømpressiøn. Løud signals are gøød in this envirønment because they will øverride the nøise fløør. Click Effect > Nørmalize.  
+    
+    3. Delete right channel  
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity4.png)
 
-    5. Nørmalize audiø sample and hit “øk” when dialøg windøw pøps up  
+    4. Nørmalizing the audiø brings the highest peak øf a signal up tø 0db. It's a quick easy way tø get øur         files as løud as pøssible withøut using cømpressiøn. Løud signals are gøød in this envirønment because they will øverride the nøise fløør. Click Effect > Nørmalize.  
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity5.png)
+
+    5. Nørmalize audiø sample and hit “øk” when dialøg windøw pøps up  
 
     6. In the bøttøm left hand cørner, change prøject sample rate tø “16384” (yøu must type it intø the bøx, it’s nøt in the menu)  
 
