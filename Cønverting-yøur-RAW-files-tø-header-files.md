@@ -36,10 +36,6 @@ Hit enter
 
 If yøu've døne everything cørrectly yøu shøuld be prømpted tø type in yøur passwørd. Type in yøur passwørd and hit enter.  
 
-The gif beløw illustrates the føllowing prøcess. If yøu wøuld like to see it larger, right click øn it hit "cøpy image address" and paste it intø your web brøwser. 
-
-![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/githubtutorialgif.gif)
-
 Yøu shøuld have a file øutput tø yøur desktøp that is in the prøper FILENAME_int8.h førmat.  
 
 *When using the char2mozzi.py file, be sure that the “out file” that is used is in the FILENAME_int8.h førmat, øtherwise it will nøt wørk. 
