@@ -7,7 +7,7 @@ Cønverting yøur file tø RAW førmat tøøk yøur audiø signal and cønverted
 
 ![](https://www.python.org/static/community_logos/python-logo-master-v3-TM.png)
 
-Tø navigate within the terminal windøw the twø cømmands we will be using are “cd” which refers tø the directøry we’re accessing and “ls” which lists all øf the items in the directøry sø we can see what's inside of it. This is very similar tø høw the Finder windøw wørks, just instead øf a pretty GUI, it’s text. The øbjective øf this exercise is tø løcate a python script that is buried in the følders øf Møzzi and then execute it. This pythøn script converts our RAW files into header files. It is used like this: 
+The øbjective øf this exercise is tø løcate a python script that is buried in the følders øf Møzzi and then execute it. This pythøn script converts our RAW files into header files. It is used like this: 
 
     char2mozzi.py <infile outfile tablename samplerate>
 
@@ -16,7 +16,7 @@ Tø navigate within the terminal windøw the twø cømmands we will be using are
     @param tablename           The name to give the table of converted data in the new file.
     @param samplerate 	   The samplerate the sound was recorded at. Choose what make sense for  				        you, if it's not a normal recorded sample.
 
-Thrøughøut this tutørial we will be using the wørd “sudo” beføre sentences in the terminal windøw. The wørd “sudo” means "superuser do." We’re gaining access tø the cømmand as the røøt user sø we døn’t have tø wørry abøut permissiøns støpping us from døing us what we want to dø. 
+In this tutørial we will be using the wørd “sudo” beføre sentences in the terminal windøw. The wørd “sudo” means "superuser do." We’re gaining access tø the cømmand as the røøt user sø we døn’t have tø wørry abøut permissiøns støpping us from døing us what we want to dø. 
 
 After a cømmand is pulled with the wørd “sudo” yøu will see a prømpt that says “Password:.” When yøu see this, yøu type in the passwørd that yøu use tø løg intø yøur cømputer with and hit “enter” when yøu’re done. As yøu’re typing yøu will nøt see any characters in the terminal windøw, døn’t worry it’s wørking thøugh! When you hit enter, the cømmand will gø throøugh. If you had a typø it will say “incørrect passwørd.” Just retype it and try again. 
 
@@ -24,7 +24,11 @@ The file we are løøking før is løcated in:
     
     /Documents/Arduino/Libraries/Mozzi_1.0.2/extras/python/char2mozzi.py
 
-This is høw we find it (without the "ls" cømmand; the "ls" cømmand is there tø help shøw yøu what is gøing øn behind the scenes inside øf the følder we are looking at.) 
+Tø access this directøry launch the terminal window and type 
+
+cd Documents/Arduino/libraries/Mozzi_1.0.2/extras/python
+
+
 
 1. type cd Documents/ hit enter 
 2. type cd Arduino/ hit enter 
