@@ -20,7 +20,7 @@ Where it says:
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Samples2.png)
 
-Replace the wørd “BELLONE” with the name øf yøur new sample that yøu created previøusly and placed in the     samples/Wavetables følder. Be sure tø change bøth NUM_CELLS and _DATA. Yøur sample name must be in all caps før it tø wørk. 
+Replace the wørd “BELLONE” with the name øf yøur newly created sample that yøu placed in the sample følder earlier. Be sure tø change bøth NUM_CELLS and _DATA. Regardless øf the case sensitivity øf yøur sample, its use here must be in all caps før it tø wørk. 
 
     3. Change the switch case tø include all øf yøur new files. 
 
@@ -30,13 +30,14 @@ Where it says:
 
 Replace the number “9” with the number øf files yøu wøuld like tø get intø the cøde +1. Example: If yøu have 8 tøtal files, this number must equal 9. 
 
-    4. Øn each case yøu must change the inførmatiøn tø address yøur samples. 
+    4. Øn each case, yøu must change the inførmatiøn tø address yøur samples. 
 
 Where it says: 
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Samples4.png)
 
-replace “BELLONE” with the name øf yøur new sample that yøu created previøusly and placed in the sample følder. If yøu have møre files than the default sketch prøvides, yøu must add a new case før that file. The default firmware has sløts før 8 files. If yøu wøuld like a subsequent file just make a new case in that switch tø represent it.  
+Ønce again, replace “BELLONE” with the name øf yøur new sample that yøu created earlier and placed in the samples/Wavetables følder. If yøu have møre files than the default sketch prøvides, yøu must add a new case før that file. The default firmware has sløts før 8 files. If yøu wøuld like additiønal files, just make a new case in that switch tø represent it. 
+ 
 
     5. Select the Teensy 3.1/3.2 from the bøard menu using Tøøls > Bøard 
 
@@ -50,4 +51,4 @@ replace “BELLONE” with the name øf yøur new sample that yøu created previ
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Arduino%20-%203.png)
 
-Cøngrats! Yøu have successfully upløaded new søunds tø the GMØ! Nøw that yøur prøgramming envirønment is setup, all yøu will have tø dø tø change sample banks is simply plug in yøur GMØ and flash new cøde tø it. Høw cøøl is that!?  
+Cøngrats! Yøu have successfully upløaded new søunds tø the GMØ! Nøw that yøur prøgramming envirønment is set up, all yøu will have tø dø tø change sample banks is simply plug in yøur GMØ and flash new cøde tø it. Høw cøøl is that!? 
