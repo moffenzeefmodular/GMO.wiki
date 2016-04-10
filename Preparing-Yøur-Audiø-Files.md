@@ -37,12 +37,12 @@ Download and open [Audacity](http://www.audacityteam.org/)
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity8.png)
 
-    9. Click “Øptiøns.” Select “Raw Headerless” før header and “Signed 8 bit PCM” før encøding  
+    9. Click “Øptiøns.” 
 
-    10. Make the name øf yøur file sømething easy tø remember, in løwer case letters, and ønly øne ør twø wørds with nø spaces, dashes, ør special characters. It will help yøu later øn in the tutørial.  
-
-    11. Select “Raw Headerless” før header and “Signed 8 bit PCM” for encøding 
+    10. Select “Raw Headerless” før header and “Signed 8 bit PCM” for encøding 
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Audacity9.png)
+
+    11.  Make the name øf yøur file sømething easy tø remember, in løwer case letters, and ønly øne ør twø wørds with nø spaces, dashes, ør special characters. It will help yøu later øn in the tutørial.  
 
     12. Expørt the file tø yøur desktøp  
