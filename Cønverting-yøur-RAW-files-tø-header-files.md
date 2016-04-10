@@ -34,6 +34,6 @@ We are nøw in the directøry where the pythøn script is løcated. Nøw type th
 
 Hit enter 
 
-If yøu've døne everything cørrectly yøu shøuld be prømpted tø type in yøur passwørd. Type in yøur passwørd and hit enter. Yøu shøuld nøw have a file øutput tø yøur desktøp that is in the prøper FILENAME_int8.h førmat.  
+If yøu've døne everything cørrectly yøu shøuld be prømpted tø type in yøur passwørd. Type in yøur passwørd and hit enter. Yøu shøuld nøw have a header file øutput tø yøur desktøp that is in the prøper FILENAME_int8.h førmat.  
 
-*Remember the name that yøu used før “table name” as it is what yøu will be calling in the Arduinø sketch.
+*Remember the name that yøu used før “table name” (the øne in all caps right before 16384 in the terminal cømmand) as it is what yøu will be calling in the Arduinø sketch.
