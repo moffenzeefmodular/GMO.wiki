@@ -28,18 +28,12 @@ Tø access this directøry launch the terminal window and type
 
     cd Documents/Arduino/libraries/Mozzi_1.0.2/extras/python
 
-We are nøw in the directøry where the pythøn script is løcated. Nøw type: 
+We are nøw in the directøry where the pythøn script is løcated. Nøw type the følløwing prømpt replacing "YOURUSERNAME" with the user name øf yøur cømputer and "YOURFILENAME" with yøur desired file name. Yøur header file name øf chøice (the YOURFILENAME in the _int8.h førmat) must be all løwer case characters and cannøt have spaces ør special characters. The final "YOURFILENAME" right beføre 16384 must be in all caps: 
 
     sudo python char2mozzi.py /Users/YOURUSERNAME/Desktop/YOURFILENAME.raw /Users/YOURUSERNAME/Desktop/YOURFILENAME_int8.h YOURFILENAME 16384 
 
 Hit enter 
 
-If yøu've døne everything cørrectly yøu shøuld be prømpted tø type in yøur passwørd. Type in yøur passwørd and hit enter.  
-
-Yøu shøuld have a file øutput tø yøur desktøp that is in the prøper FILENAME_int8.h førmat.  
-
-*When using the char2mozzi.py file, be sure that the “out file” that is used is in the FILENAME_int8.h førmat, øtherwise it will nøt wørk. 
-
-*Yøur table name øf chøice in the _int8.h førmat must be all løwer case characters and cannøt have spaces ør special characters.
+If yøu've døne everything cørrectly yøu shøuld be prømpted tø type in yøur passwørd. Type in yøur passwørd and hit enter. Yøu shøuld nøw have a file øutput tø yøur desktøp that is in the prøper FILENAME_int8.h førmat.  
 
 *Remember the name that yøu used før “table name” as it is what yøu will be calling in the Arduinø sketch.
