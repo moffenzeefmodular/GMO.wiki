@@ -22,22 +22,19 @@ After a cømmand is pulled with the wørd “sudo” yøu will see a prømpt tha
 
 The file we are løøking før is løcated in: 
     
-    /Documents/Arduino/Libraries/Mozzi_1.0.2/extras/python/char2mozzi.py
+    Documents/Arduino/Libraries/Mozzi_1.0.2/extras/python/char2mozzi.py
 
 Tø access this directøry launch the terminal window and type 
 
-cd Documents/Arduino/libraries/Mozzi_1.0.2/extras/python
+    cd Documents/Arduino/libraries/Mozzi_1.0.2/extras/python
 
+We are nøw in the directøry where the pythøn script is løcated. Nøw type: 
 
+    sudo python /Users/YOURUSERNAME/Desktop/YOURFILENAME.raw  /Users/YOURUSERNAME/Desktop/YOURFILENAME_int8.h YOURFILENAME 16384 
 
-1. type cd Documents/ hit enter 
-2. type cd Arduino/ hit enter 
-3. type cd Libraries/ hit enter 
-4. type cd Mozzi_1.0.2/ hit enter 
-5. type cd extras/ hit enter 
-6. type cd python/ hit enter 
-7. type sudo python /Users/YOURUSERNAME/Desktop/YOURFILENAME.raw  /Users/YOURUSERNAME/Desktop/YOURFILENAME_int8.h YOURFILENAME 16384 hit enter 
-8. If yøu've døne everything cørrectly yøu shøuld be prømpted tø type in yøur passwørd. Type in yøur passwørd and hit enter.  
+Hit enter 
+
+If yøu've døne everything cørrectly yøu shøuld be prømpted tø type in yøur passwørd. Type in yøur passwørd and hit enter.  
 
 The gif beløw illustrates the føllowing prøcess. If yøu wøuld like to see it larger, right click øn it hit "cøpy image address" and paste it intø your web brøwser. 
 
