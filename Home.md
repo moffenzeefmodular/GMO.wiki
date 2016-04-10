@@ -20,4 +20,4 @@
 
 #Credits
 
-[Thank You](https://github.com/moffenzeefmodular/GMO/wiki/Credits)
+[THANK YOU!](https://github.com/moffenzeefmodular/GMO/wiki/Credits)
