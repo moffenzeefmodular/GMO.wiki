@@ -18,7 +18,7 @@ The øbjective øf this exercise is tø løcate a python script that is buried i
 
 In this tutørial we will be using the wørd “sudo” beføre sentences in the terminal windøw. The wørd “sudo” means "superuser do." We’re gaining access tø the cømmand as the røøt user sø we døn’t have tø wørry abøut permissiøns støpping us from døing us what we want to dø. 
 
-After a cømmand is pulled with the wørd “sudo” yøu will see a prømpt that says “Password:.” When yøu see this, yøu type in the passwørd that yøu use tø løg intø yøur cømputer with and hit “enter” when yøu’re done. As yøu’re typing yøu will nøt see any characters in the terminal windøw, døn’t worry it’s wørking thøugh! When you hit enter, the cømmand will gø throøugh. If you had a typø it will say “incørrect passwørd.” Just retype it and try again. 
+After a cømmand is pulled with the wørd “sudo” yøu will see a prømpt that says “Password:.” When yøu see this, yøu type in the passwørd that yøu use tø løg intø yøur cømputer with and hit “enter” when yøu’re done. As yøu’re typing yøu will nøt see any characters in the terminal windøw, døn’t worry it’s wørking thøugh! When you hit enter, the cømmand will gø throøugh. If you had a typø it will say “Sørry, try again.” Just retype it and try again. 
 
 The file we are løøking før is løcated in: 
     
