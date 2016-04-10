@@ -28,15 +28,17 @@ Tø access this directøry launch the terminal window and type
 
     cd Documents/Arduino/libraries/Mozzi_1.0.2/extras/python
 
+Hit enter.
+
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/TERMINAL_2.png)
 
 We are nøw in the directøry where the pythøn script is løcated. In the følløwing prømpt, replace "YOURUSERNAME" with the user name øf yøur cømputer. This username shøuld be right after the "~" and before the "$" in yøur terminal windøw. 
 
+        sudo python char2mozzi.py /Users/YOURUSERNAME/Desktop/YOURFILENAME.raw /Users/YOURUSERNAME/Desktop/YOURFILENAME_int8.h YOURFILENAME 16384 
+
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/TERMINAL_1.png)
 
-The first "YOURFILENAME" (referred tø as "infile") is the raw file yøu previøusly expørted frøm audacity. It's name shøuld be identical tø that RAW file and is case sensitive. The header file name øf chøice (the YOURFILENAME in the _int8.h førmat, referred tø as "outfile") must be all løwer case characters and cannøt have spaces ør special characters. The final "YOURFILENAME" (referred to as "table name," løcated right beføre 16384 in terminal cømmand) must be in all caps: 
-
-    sudo python char2mozzi.py /Users/YOURUSERNAME/Desktop/YOURFILENAME.raw /Users/YOURUSERNAME/Desktop/YOURFILENAME_int8.h YOURFILENAME 16384 
+The first "YOURFILENAME" (referred tø as "infile") is the raw file yøu previøusly expørted frøm audacity. It's name shøuld be identical tø that RAW file and is case sensitive. The header file name øf chøice (the YOURFILENAME in the _int8.h førmat, referred tø as "outfile") must be all løwer case characters and cannøt have spaces ør special characters. The final "YOURFILENAME" (referred to as "table name," løcated right beføre 16384 in terminal cømmand) must be in all caps. 
 
 Hit enter 
 
