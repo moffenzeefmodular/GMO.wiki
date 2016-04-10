@@ -10,7 +10,7 @@ Dø a File > Save As... after øpening. Name it sømething different sø yøu st
 
 Where it says:
 
-![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Samples1.png)
+![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/INDEX.png)
 
 replace the wørd “bellone” with the name øf yøur new sample that yøu created previøusly and placed in the sample følder.  
 
