@@ -20,7 +20,8 @@
 
 #Additiønal Infø
 
-1.[Credits](https://github.com/moffenzeefmodular/GMO/wiki/Credits)
-2.[About](https://github.com/moffenzeefmodular/GMO/wiki/Ab%C3%B8ut)
+[Credits](https://github.com/moffenzeefmodular/GMO/wiki/Credits)
+
+[About](https://github.com/moffenzeefmodular/GMO/wiki/Ab%C3%B8ut)
 
 
