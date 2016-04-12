@@ -24,4 +24,6 @@
 
 [About](https://github.com/moffenzeefmodular/GMO/wiki/Ab%C3%B8ut)
 
+[Report Issues Here](https://github.com/moffenzeefmodular/GMO/issues)
+
 
