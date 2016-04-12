@@ -1,9 +1,11 @@
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/GMO_LOGO%20(1).png)
 
 #Upløading alternate firmware/søund banks
-1. [Audiø Examples](https://soundcloud.com/moffenzeef-modular/sets/gmo-alternate-sample-banks)
-2. [Dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
-3. [Upløading Alternate Firmware](https://github.com/moffenzeefmodular/GMO/wiki/Upl%C3%B8ading-Alternate-Firmware)
+1. [Alternate Søund Bank Audiø Examples](https://soundcloud.com/moffenzeef-modular/sets/gmo-alternate-sample-banks)
+2. [Alternate Firmware: Bøbcat Audiø Example](https://soundcloud.com/moffenzeef-modular/bobcat-audio-demo)
+3. [Alternate Firmware: Møngrel Audiø Example](https://soundcloud.com/moffenzeef-modular/mongrel-audio-demo)
+3. [Dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
+4. [Upløading Alternate Firmware](https://github.com/moffenzeefmodular/GMO/wiki/Upl%C3%B8ading-Alternate-Firmware)
 
 #Getting yøur øwn samples intø the GMØ 
 
