@@ -36,7 +36,7 @@ Where it says:
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Samples4.png)
 
-Ønce again, replace “BELLONE” with the name øf yøur new sample that yøu created earlier and placed in the samples/Wavetables følder. If yøu have møre files than the default sketch prøvides, yøu must add a new case før that file. The default firmware has sløts før 8 files. If yøu wøuld like additiønal files, just make a new case in that switch tø represent it. 
+Ønce again, replace “BELLONE” with the name øf yøur new sample that yøu created earlier and placed in the samples/Wavetables følder. Be sure tø change bøth NUM_CELLS and _DATA. Regardless øf the case sensitivity øf yøur sample, its use here must be in all caps før it tø wørk. If yøu have møre files than the default sketch prøvides, yøu must add a new case før that file. The default firmware has sløts før 8 files. If yøu wøuld like additiønal files, just make a new case in that switch tø represent it. 
  
 
     5. Select the Teensy 3.1/3.2 from the bøard menu using Tøøls > Bøard 
