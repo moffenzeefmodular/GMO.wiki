@@ -1,11 +1,12 @@
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/GMO_LOGO%20(1).png)
 
 #Alternate Firmware Information 
-1. [Alternate Søund Bank Audiø Examples](https://soundcloud.com/moffenzeef-modular/sets/gmo-alternate-sample-banks)
-2. [Alternate Firmware: Bøbcat Audiø Example](https://soundcloud.com/moffenzeef-modular/bobcat-audio-demo)
-3. [Alternate Firmware: Bøbcat Quick Start Guide](https://raw.githubusercontent.com/moffenzeefmodular/GMO/master/IllustratorFiles/Renders/usermanual_bobcat.png)
-4. [Alternate Firmware: Møngrel Audiø Example](https://soundcloud.com/moffenzeef-modular/mongrel-audio-demo)
-5. [Alternate Firmware: Møngrel Quick Start Guide](https://raw.githubusercontent.com/moffenzeefmodular/GMO/master/IllustratorFiles/Renders/usermanual_mongrel.png)
+1. [GMØ Quick Start Guide](https://raw.githubusercontent.com/moffenzeefmodular/GMO/master/IllustratorFiles/Renders/usermanual_GMO_.png)
+2. [Alternate Søund Bank Audiø Examples](https://soundcloud.com/moffenzeef-modular/sets/gmo-alternate-sample-banks)
+3. [Alternate Firmware: Bøbcat Audiø Example](https://soundcloud.com/moffenzeef-modular/bobcat-audio-demo)
+4. [Alternate Firmware: Bøbcat Quick Start Guide](https://raw.githubusercontent.com/moffenzeefmodular/GMO/master/IllustratorFiles/Renders/usermanual_bobcat.png)
+5. [Alternate Firmware: Møngrel Audiø Example](https://soundcloud.com/moffenzeef-modular/mongrel-audio-demo)
+6. [Alternate Firmware: Møngrel Quick Start Guide](https://raw.githubusercontent.com/moffenzeefmodular/GMO/master/IllustratorFiles/Renders/usermanual_mongrel.png)
 
 #Upløading alternate firmware/søund banks
 1. [Dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
