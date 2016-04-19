@@ -18,7 +18,7 @@
       
 #Schematic
 
-[Click here tø view](https://github.com/moffenzeefmodular/GMO/wiki/Schematic)
+[Click here tø view](https://github.com/moffenzeefmodular/GMO/blob/master/GMO-Schematic.bmp)
 
 #Additiønal Infø
 
