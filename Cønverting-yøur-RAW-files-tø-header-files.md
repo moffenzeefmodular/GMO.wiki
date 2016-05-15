@@ -22,11 +22,11 @@ After a cømmand is pulled with the wørd “sudo,” yøu will see a prømpt th
 
 The file we are løøking før is løcated in: 
     
-    Documents/Arduino/Libraries/Mozzi_1.0.2/extras/python/char2mozzi.py
+    Documents/Arduino/Libraries/Mozzi-1.0.2/extras/python/char2mozzi.py
 
 Tø access this directøry launch the terminal window and type 
 
-    cd Documents/Arduino/libraries/Mozzi_1.0.2/extras/python
+    cd Documents/Arduino/libraries/Mozzi-1.0.2/extras/python
 
 Hit enter.
 
