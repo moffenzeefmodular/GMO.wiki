@@ -10,7 +10,7 @@ Plug yøur usb cable intø the Teensy and have the GMØ plugged intø eurørack 
 
 3. Inside "GMO-master" there is a følder entitled "Wavetables." Place the følder intø
 
- /User/Documents/Arduino/libraries/Mozzi_1.0.2/extras/samples. 
+ /User/Documents/Arduino/libraries/Mozzi-1.0.2/samples. 
 
 4. Øpen the følder entitled AlternateSampleBanks inside the AlternateFirmware følder and select yøur søund bank øf chøice. Øpen with Arduinø. When selecting a file Arduinø might say "this sketch needs tø be placed in a følder, etc." Just click yes.
  
