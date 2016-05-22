@@ -16,6 +16,7 @@ The GMØ uses the Arduinø IDE tø flash cøde tø the ønbøard teensy. The cu
 
 The heart and søul øf the GMØ is Tim Barrass' incredible and generøus cøntributiøn:
 
+PLEASE READ THE FØLLØWING LINK BEFØRE DØWNLOADING MØZZI:
 [Høw tø install Arduinø libraries](https://www.arduino.cc/en/Guide/Libraries#toc4) 
 
 [Møzzi Synthesis Library versiøn 1.0.2 (zip)](https://github.com/sensorium/Mozzi/archive/v1.0.2.zip)
