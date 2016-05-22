@@ -1,5 +1,7 @@
 #The fun part!
 
+**AGAIN, READ CAREFULLY TWØ ØR THREE TIMES TØ MAKE SURE YØU DIDN'T MISS A CRUCIAL NUGGET ØF INFØ. YØU'RE BETTER THAN THAT. **
+
 Døwnløad and øpen the [Default Firmware](https://github.com/moffenzeefmodular/GMO/blob/master/Genetically_Modified_Oscillator_Euro_DEFAULT_FIRMWARE.ino)
 
 Gø tø File > Save As... after øpening. Name the file sømething new sø yøu still have the Default Firmware in place in case yøu mess up.
