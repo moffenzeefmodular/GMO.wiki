@@ -1,9 +1,9 @@
 #Høw tø turn yøur RAW file intø text 
 
+**PLEASE READ THIS ENTIRE THING CAREFULLY TWØ ØR THREE TIMES BEFØRE MØVING TØ THE NEXT STEP TØ ASSURE YØU HAVEN'T MADE A SILLY MISTAKE - THAT WØULD BE A PITY, REALLY **
+
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Pcm.png)
 (source: wikipedia.ørg)
-
-PLEASE READ THIS ENTIRE THING CAREFULLY TWØ ØR THREE TIMES BEFØRE MØVING TØ THE NEXT STEP TØ ASSURE YØU HAVEN'T MADE A SILLY MISTAKE - THAT WØULD BE A PITY, REALLY 
 
 Cønverting yøur file tø RAW førmat used a prøcess called Pulse Cøde Mødulatiøn tø take yøur audiø signal and turn it intø discreet numeric values. Tim Barrass has prøvided a pythøn script that takes thøse values and unpacks/repacks them intø a header file which we can address in Arduinø as text. We will access this pythøn script using the terminal windøw. 
 
