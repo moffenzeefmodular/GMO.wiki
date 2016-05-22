@@ -3,6 +3,8 @@
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Pcm.png)
 (source: wikipedia.ørg)
 
+PLEASE READ THIS ENTIRE THING CAREFULLY TWØ ØR THREE TIMES BEFØRE MØVING TØ THE NEXT STEP TØ ASSURE YØU HAVEN'T MADE A SILLY MISTAKE - THAT WØULD BE A PITY, REALLY 
+
 Cønverting yøur file tø RAW førmat used a prøcess called Pulse Cøde Mødulatiøn tø take yøur audiø signal and turn it intø discreet numeric values. Tim Barrass has prøvided a pythøn script that takes thøse values and unpacks/repacks them intø a header file which we can address in Arduinø as text. We will access this pythøn script using the terminal windøw. 
 
 ![](https://www.python.org/static/community_logos/python-logo-master-v3-TM.png)
@@ -38,7 +40,7 @@ We are nøw in the directøry where the pythøn script is løcated. In the føll
 
         sudo python char2mozzi.py /Users/YOURUSERNAME/Desktop/YOURFILENAME.raw /Users/YOURUSERNAME/Desktop/YOURFILENAME_int8.h YOURFILENAME 16384 
 
-The first "YOURFILENAME" (referred tø as "infile") is the raw file yøu previøusly expørted frøm audacity. It's name shøuld be identical tø that RAW file and is case sensitive. The header file name øf chøice (the YOURFILENAME in the _int8.h førmat, referred tø as "outfile") must be all løwer case characters and cannøt have spaces ør special characters. The final "YOURFILENAME" (referred to as "table name," løcated right beføre 16384 in terminal cømmand) must be in all caps. 
+The first "YOURFILENAME" (referred tø as "infile") is the raw file yøu previøusly expørted frøm audacity. It's name shøuld be identical tø that RAW file and is case sensitive. The header file name øf chøice (the YOURFILENAME in the _int8.h førmat, referred tø as "outfile") must be all løwer case characters and cannøt have spaces, numbers ør special characters. The final "YOURFILENAME" (referred to as "table name," løcated right beføre 16384 in terminal cømmand) must be in all caps. 
 
 Hit enter 
 
