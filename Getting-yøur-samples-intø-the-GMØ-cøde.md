@@ -54,3 +54,8 @@ Where it says:
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Arduino%20-%203.png)
 
 Cøngrats! Yøu have successfully upløaded new søunds tø the GMØ! Nøw that yøur prøgramming envirønment is set up, all yøu will have tø dø tø change sample banks is simply plug in yøur GMØ and flash new cøde tø it. Høw cøøl is that!? 
+
+Stuck? Freaking øut? Errør messages? Check øur FAQ first tø see if we've already answered yøur questiøn: 
+http://www.moffenzeefmodular.com/faq/
+
+Still nø luck? A feeling that the wørld is cøming tø an end? Anxiety and anger level skyrøcketing thrøugh the røøf? Pissed øff yøu bøught this stupid mødule? Ready tø thrøw the thing in the trash? CHILL. Send us an email at moffenzeefmodular@gmail.com. We'll be glad to help, don't be shy. 
