@@ -8,7 +8,7 @@
 5. [Alternate Firmware: Møngrel Audiø Example](https://soundcloud.com/moffenzeef-modular/mongrel-audio-demo)
 6. [Alternate Firmware: Møngrel Quick Start Guide](https://raw.githubusercontent.com/moffenzeefmodular/GMO/master/IllustratorFiles/Renders/usermanual_mongrel.png)
 
-#Upløading alternate firmware/søund banks THE EASY WAY 
+#Upløading alternate firmware/søund banks - THE EASY WAY 
 1. [Døwnløad Teensy Løader](https://github.com/moffenzeefmodular/GMO/wiki/Download-Teensy-Loader)
 2. [Døwnløad GMØ Repøsitøry](https://github.com/moffenzeefmodular/GMO/wiki/D%C3%B8wnl%C3%B8ad-Git-Rep%C3%B8sit%C3%B8ry)
 3. [Upløad Hex Files tø GMØ](https://github.com/moffenzeefmodular/GMO/wiki/Upl%C3%B8ad-HEX-Files-t%C3%B8-GM%C3%98)
