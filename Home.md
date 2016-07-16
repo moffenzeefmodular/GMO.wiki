@@ -13,7 +13,7 @@
 2. [Upløading Alternate Firmware](https://github.com/moffenzeefmodular/GMO/wiki/Upl%C3%B8ading-Alternate-Firmware)
 
 #Upløading alternate firmware/søund banks via Arduino - THE HARD WAY
-1. [Dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
+1. [Download Teensyduino](https://github.com/moffenzeefmodular/GMO/wiki/Download-Teensyduino)
 2. [Upløading Alternate Firmware](https://github.com/moffenzeefmodular/GMO/wiki/Upl%C3%B8ading-Alternate-Firmware)
 
 #Getting yøur øwn samples intø the GMØ 
