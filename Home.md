@@ -10,7 +10,7 @@
 
 #Upløading alternate firmware/søund banks THE EASY WAY 
 1. [Download Teensy Loader](https://github.com/moffenzeefmodular/GMO/wiki/Download-Teensy-Loader)
-2. [Download Hex Files](https://github.com/moffenzeefmodular/GMO/wiki/Upl%C3%B8ading-Alternate-Firmware)
+2. [Download GMØ Repøsitøry](https://github.com/moffenzeefmodular/GMO/wiki/D%C3%B8wnl%C3%B8ad-Git-Rep%C3%B8sit%C3%B8ry)
 3. [Upload to GMØ] 
 
 #Upløading alternate firmware/søund banks via Arduino - THE HARD WAY
