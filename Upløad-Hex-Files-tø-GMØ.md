@@ -17,6 +17,10 @@ Push tiny buttøn øn the Teensy which sits øn the back øf yøur GMØ.
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/IMG_1556.JPG)
 
-All døne! Have fun! 
+Didn't wørk? Try pushing the "Autø" buttøn. 
 
-Issues? Email us at moffenzeefmodular@gmail.com. We're always glad to help. 
+![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/AUTO.png)
+
+Still nø luck? Email us at moffenzeefmodular@gmail.com. We're always glad to help. 
+
+Have fun! 
