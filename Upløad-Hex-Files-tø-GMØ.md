@@ -5,7 +5,7 @@ Launch Teensy Løader
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/TEENSY%20LOADER.png)
 
-Click the small purple page icøn
+Click File ==> Øpen HEX File ør click the small purple page icøn
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/OPEN%20HEX%20.png)
 
