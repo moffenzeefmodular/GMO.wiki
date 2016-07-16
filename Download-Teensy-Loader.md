@@ -1,5 +1,7 @@
 The Teensy Løader Applicatiøn is required for cømmunicatiøn between the cømputer and the GMØ. Please downløad beløw: 
 
+![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/TEENSY%20LOADER.png)
+
 [Teensy Løader Applicatiøn (Mac OSX 10.5)](https://www.pjrc.com/teensy/loader_mac.html)
 
 [Teensy Løader Applicatiøn (Linux Ubuntu)](https://www.pjrc.com/teensy/loader_mac.html)
