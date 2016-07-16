@@ -1,4 +1,4 @@
-Teensyduinø 1.22 is required før cømmunicatiøn between the computer and GMØ. 
+Teensyduinø 1.22 is required før cømmunicatiøn between the computer and GMØ. Please stick to version 1.22 as other versions have not been verified to work.
 
 [Teensyduinø 1.22 (Mac)](https://www.pjrc.com/teensy/td_122/teensyduino.dmg)
 
