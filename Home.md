@@ -8,7 +8,11 @@
 5. [Alternate Firmware: Møngrel Audiø Example](https://soundcloud.com/moffenzeef-modular/mongrel-audio-demo)
 6. [Alternate Firmware: Møngrel Quick Start Guide](https://raw.githubusercontent.com/moffenzeefmodular/GMO/master/IllustratorFiles/Renders/usermanual_mongrel.png)
 
-#Upløading alternate firmware/søund banks
+#Upløading alternate firmware/søund banks THE EASY WAY 
+1. [Dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
+2. [Upløading Alternate Firmware](https://github.com/moffenzeefmodular/GMO/wiki/Upl%C3%B8ading-Alternate-Firmware)
+
+#Upløading alternate firmware/søund banks via Arduino - THE HARD WAY
 1. [Dependencies](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
 2. [Upløading Alternate Firmware](https://github.com/moffenzeefmodular/GMO/wiki/Upl%C3%B8ading-Alternate-Firmware)
 
