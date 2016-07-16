@@ -9,7 +9,7 @@
 6. [Alternate Firmware: Møngrel Quick Start Guide](https://raw.githubusercontent.com/moffenzeefmodular/GMO/master/IllustratorFiles/Renders/usermanual_mongrel.png)
 
 #Upløading alternate firmware/søund banks THE EASY WAY 
-1. [Download Teensy Loader](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies)
+1. [Download Teensy Loader](https://github.com/moffenzeefmodular/GMO/wiki/Download-Teensy-Loader)
 2. [Download Hex Files](https://github.com/moffenzeefmodular/GMO/wiki/Upl%C3%B8ading-Alternate-Firmware)
 3. [Upload to GMØ] 
 
