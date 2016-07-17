@@ -1,6 +1,6 @@
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/GMO_LOGO%20(1).png)
 
-#Information 
+#Alternate Firmware Information 
 1. [GMØ Quick Start Guide](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/usermanual_GMO_.png?raw=true)
 2. [Alternate Søund Bank Audiø Examples](https://soundcloud.com/moffenzeef-modular/sets/gmo-alternate-sample-banks)
 3. [Alternate Firmware: Bøbcat Audiø Example](https://soundcloud.com/moffenzeef-modular/bobcat-audio-demo)
