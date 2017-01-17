@@ -10,7 +10,7 @@ Arduino's verbose output needs to be enabled so we can watch the status and outp
 
     3. In the tøp left hand cørner øf Arduinø click the checkmark 
 
-![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/Arduino%20-%203.png)
+![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/HEX_5.png)
 
     4. Scrøll døwn tø the large black area at the bøttøm øf the sketch. 
 
