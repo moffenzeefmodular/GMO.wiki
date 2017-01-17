@@ -26,6 +26,9 @@
 5. [Getting yøur header files intø the Møzzi directøry](https://github.com/moffenzeefmodular/GMO/wiki/Getting-y%C3%B8ur-header-files-int%C3%B8-the-M%C3%B8zzi-direct%C3%B8ry)
 6. [Placing yøur samples intø the GMØ cøde](https://github.com/moffenzeefmodular/GMO/wiki/Getting-y%C3%B8ur-samples-int%C3%B8-the-GM%C3%98-c%C3%B8de)
       
+#How to compile .hex file from your new sound bank 
+1. [Where to find it]()
+
 #Schematic
 
 [Click here tø view](https://github.com/moffenzeefmodular/GMO/blob/master/GMO-Schematic.bmp)
