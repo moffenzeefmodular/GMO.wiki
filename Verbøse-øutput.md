@@ -23,3 +23,5 @@ Arduino's verbose output needs to be enabled so we can watch the status and outp
     6. Search før the file path using Finder's "Gø tø Følder"
 
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/HEX_4.png)
+
+Yøu føund em' skippy! 
