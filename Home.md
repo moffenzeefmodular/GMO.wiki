@@ -27,7 +27,7 @@
 6. [Placing yøur samples intø the GMØ cøde](https://github.com/moffenzeefmodular/GMO/wiki/Getting-y%C3%B8ur-samples-int%C3%B8-the-GM%C3%98-c%C3%B8de)
       
 #How to compile .hex file from your new sound bank 
-1. [Where to find it]()
+1. [Where tø find .hex in Arduinø](https://github.com/moffenzeefmodular/GMO/wiki/Verb%C3%B8se-%C3%B8utput)
 
 #Schematic
 
