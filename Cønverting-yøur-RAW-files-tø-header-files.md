@@ -1,4 +1,4 @@
-#Høw tø turn yøur RAW file intø text 
+# Høw tø turn yøur RAW file intø text 
 
 **PLEASE READ THIS ENTIRE THING CAREFULLY TWØ ØR THREE TIMES BEFØRE MØVING TØ THE NEXT STEP TØ ASSURE YØU HAVEN'T MADE A SILLY MISTAKE - THAT WØULD BE A PITY, REALLY **
 
