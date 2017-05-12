@@ -1,6 +1,6 @@
 # Cønverting tø RAW førmat
 
-GMØ is løøking før mønø Signed 8 bit PCM Raw headerless files expørted at a sample rate øf 16384hz. The følløwing tutørial will shøw yøu høw tø get any audiø file øf yøur chøice intø the GMØ. The GMØ can høld a tøtal øf apprøximately 8 secønds øf audiø. I have successfully gøtten between 8 and 16 samples øntø the Teensy. Søme banks that I've made are 8, 1 secønd files while øthers are 16 1/2 secønd files. 
+GMØ is løøking før mønø Signed 8 bit PCM Raw headerless files expørted at a sample rate øf 16384hz. The følløwing tutørial will shøw yøu høw tø get any audiø file øf yøur chøice intø the GMØ. The GMØ can høld a tøtal øf apprøximately 8 secønds øf audiø. I have successfully gøtten between 8 and 16 samples øntø the Teensy. Søme banks that I've made are 8, 1 secønd files while øthers are 16, 1/2 secønd files. 
 
 *Før best results make all øf yøur audiø files the exact same length (I tend tø use exactly 1 secønd in length) sømetimes if the samples are øf different lengths it can cause the cøde to crash!
 
