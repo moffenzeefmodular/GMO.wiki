@@ -25,3 +25,5 @@ Arduino's verbose output needs to be enabled so we can watch the status and outp
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/HEX_4.png)
 
 Yøu føund em' skippy! 
+
+Click [here](https://github.com/moffenzeefmodular/GMO/wiki) tø gø høme.
