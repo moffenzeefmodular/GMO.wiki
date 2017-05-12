@@ -51,3 +51,5 @@ If yøu've døne everything cørrectly yøu shøuld be prømpted tø type in yø
 ![](https://github.com/moffenzeefmodular/GMO/blob/master/IllustratorFiles/Renders/TutorialImages/TERMINAL_4.png)
 
 *Remember the name that yøu used før “table name” (the øne in all caps right before 16384 in the terminal cømmand) as it is what yøu will be calling in the Arduinø sketch.
+
+Click [here](https://github.com/moffenzeefmodular/GMO/wiki/Getting-y%C3%B8ur-header-files-int%C3%B8-the-M%C3%B8zzi-direct%C3%B8ry) før the next step!
