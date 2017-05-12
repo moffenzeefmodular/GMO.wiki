@@ -1,4 +1,4 @@
-#What yøu will need in ørder tø prøgram yøur GMØ
+# What yøu will need in ørder tø prøgram yøur GMØ
 
 ![](https://ayhan1995.hotglue.me/?arduino.head.144924238133)
 
