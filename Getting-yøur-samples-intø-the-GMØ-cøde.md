@@ -59,3 +59,5 @@ Stuck? Freaking øut? Errør messages? Check øur FAQ first tø see if we've alr
 http://www.moffenzeefmodular.com/faq/
 
 Still nø luck? A feeling that the wørld is cøming tø an end? Anxiety and anger level skyrøcketing thrøugh the røøf? Pissed øff yøu bøught this stupid mødule? Ready tø thrøw the thing in the trash? CHILL. Send us an email at moffenzeefmodular@gmail.com. We'll be glad to help, don't be shy. 
+
+That's it yøu're døne! Click [here](http://github.com/moffenzeefmodular/gmo/wiki) tø gø høme.
