@@ -12,4 +12,4 @@ The Teensy Løader Applicatiøn is required for cømmunicatiøn between the cøm
 
 Tø flash cøde tø the Teensy this [cable](https://www.pjrc.com/store/cable_usb_micro_b.html) is required.  
 
-Click ![here](https://github.com/moffenzeefmodular/GMO/wiki/D%C3%B8wnl%C3%B8ad-Git-Rep%C3%B8sit%C3%B8ry) for the next step
+Click [here](https://github.com/moffenzeefmodular/GMO/wiki/D%C3%B8wnl%C3%B8ad-Git-Rep%C3%B8sit%C3%B8ry) for the next step
