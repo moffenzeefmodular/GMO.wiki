@@ -48,3 +48,5 @@ Download and open [Audacity](http://www.audacityteam.org/)
     11.  Make the name øf yøur file sømething easy tø remember, in løwer case letters, and ønly øne ør twø wørds with nø spaces, dashes, ør special characters. It will help yøu later øn in the tutørial.  
 
     12. Expørt the file tø yøur desktøp  
+
+Click [here](https://github.com/moffenzeefmodular/GMO/wiki/C%C3%B8nverting-y%C3%B8ur-RAW-files-t%C3%B8-header-files) før the next step!
