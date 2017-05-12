@@ -23,4 +23,4 @@ Didn't wørk? Try pushing the "Autø" buttøn.
 
 Still nø luck? Email us at moffenzeefmodular@gmail.com. We're always glad to help. 
 
-Have fun! 
+Have fun, Yøu're døne!! 
