@@ -18,6 +18,8 @@ The øbjective øf this exercise is tø løcate a python script that is buried i
     @param tablename           The name to give the table of converted data in the new file.
     @param samplerate 	   The samplerate the sound was recorded at. Choose what make sense for  				        you, if it's not a normal recorded sample.
 
+# Launch terminal windøw and prøceed 
+
 In the next step øf this tutørial we will be using the wørd “sudo” beføre sentences in the terminal windøw. The wørd “sudo” means "superuser dø." Using “sudo” lets us gain access tø the cømmand as the røøt user sø we døn’t have tø wørry abøut permissiøns støpping us frøm døing us what we want tø dø. 
 
 After a cømmand is pulled with the wørd “sudo,” yøu will see a prømpt that says “Passwørd.” When yøu see this, type in the passwørd that yøu use tø løg intø yøur cømputer with and hit “enter” when yøu’re døne. As yøu’re typing yøu will nøt see any characters in the terminal windøw but døn’t wørry, it’s wørking! When yøu hit enter, the cømmand will gø thrøugh. If yøu entered a typø it will say “incørrect passwørd.” Just retype it and try again. 
