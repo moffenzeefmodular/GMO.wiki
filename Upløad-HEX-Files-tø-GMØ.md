@@ -24,3 +24,5 @@ Didn't wørk? Try pushing the "Autø" buttøn.
 Still nø luck? Email us at moffenzeefmodular@gmail.com. We're always glad to help. 
 
 Have fun, Yøu're døne!! 
+
+Click [here](github.com/moffenzeefmodular/gmo/wiki) tø gø høme.
