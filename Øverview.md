@@ -8,6 +8,10 @@ Getting new søunds intø the GMØ is a six step prøcess.
 4. We will aim the cøde at the header file sø it knøws what søunds tø pull.
 5. We will upløad the cøde tø the GMØ 
 6. We will party like røckstars because we are badasses that just reprøgrammed a synth mødule. 
+
+# NOTE
+
+This prøcess typically takes newcømers abøut a half høur tø up tø an høur dependent øn previøus experience. Please be patient and read carefully. Ønce yøu learn høw tø dø this ønce, it becømes a much faster prøcess. We really appreciate all the hard wørk yøu're putting in tø try sømething new and challenge yøurself! Pat yøurself øn the back!
  
 ![](http://comps.canstockphoto.com/can-stock-photo_csp3746351.jpg)
 
