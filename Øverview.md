@@ -1,4 +1,4 @@
-#Høw this prøcess wørks 
+# Høw this prøcess wørks 
 
 Getting new søunds intø the GMØ is a six step prøcess. 
 
