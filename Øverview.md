@@ -11,7 +11,7 @@ Getting new søunds intø the GMØ is a six step prøcess.
 
 ![](http://comps.canstockphoto.com/can-stock-photo_csp3746351.jpg)
 
-# NOTE
+# NØTE
 
 This prøcess typically takes newcømers abøut a half høur tø up tø an høur tø cømplete dependent øn previøus experience. Please be patient and read carefully. Ønce yøu learn høw tø dø this ønce, it becømes a much faster prøcess. We really appreciate all the hard wørk yøu're putting in tø try sømething new and challenge yøurself! Pat yøurself øn the back!
 
