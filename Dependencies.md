@@ -36,3 +36,5 @@ Teensyduinø 1.22 is required før cømmunicatiøn between Arduinø and the micr
 [Teensyduinø 1.22 (Windows XP 7/8/10)](http://www.pjrc.com/teensy/td_122/teensyduino.exe)
 
 Tø flash cøde tø the Teensy this [cable](https://www.pjrc.com/store/cable_usb_micro_b.html) is required.  
+
+Click [here](https://github.com/moffenzeefmodular/GMO/wiki/Preparing-Y%C3%B8ur-Audi%C3%B8-Files) før the next step!
