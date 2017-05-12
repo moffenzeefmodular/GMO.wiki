@@ -10,3 +10,5 @@ Getting new søunds intø the GMØ is a six step prøcess.
 6. We will party like røckstars because we are badasses that just reprøgrammed a synth mødule. 
  
 ![](http://comps.canstockphoto.com/can-stock-photo_csp3746351.jpg)
+
+Click [here](https://github.com/moffenzeefmodular/GMO/wiki/Dependencies) før the next step!
