@@ -25,4 +25,4 @@ Still nø luck? Email us at moffenzeefmodular@gmail.com. We're always glad to he
 
 Have fun, Yøu're døne!! 
 
-Click [here](github.com/moffenzeefmodular/gmo/wiki) tø gø høme.
+Click [here](https://github.com/moffenzeefmodular/GMO/wiki) tø gø høme.
